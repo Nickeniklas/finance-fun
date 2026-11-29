@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:45:00Z",
+  "generatedAt": "2026-11-29T08:45:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -48,53 +48,6 @@
           "headline": "BASF ends efforts to acquire Evonik and reaffirms disciplined approach to capital allocation",
           "source": "BASF",
           "priceReaction": "Evonik -16% to €18.30 at close; BASF up as much as 2.9%"
-        }
-      ]
-    },
-    {
-      "id": "isp-bmps-takeover-offer",
-      "ticker": "ISP.MI",
-      "counterparty": "Banca Monte dei Paschi di Siena (BMPS.MI)",
-      "type": "acquisition",
-      "currentStatus": "approved",
-      "whyItMatters": "MPS shareholders, led by Delfin and Caltagirone, voted down CEO Lovaglio's all-share bids for Banco BPM and Banca Generali and the Mediobanca merger, opening the way for Intesa's sweetened offer. With ECB authorisation in hand and Consob now approving the offer document, the acceptance period runs from 24 November 2026 to 22 January 2027; Italy's antitrust authority, which may demand branch sales, is the last visible hurdle to creating the eurozone's second-largest bank by market value.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-10-03",
-          "headline": "Italy's Intesa raises MPS takeover offer price and warns it could drop bid",
-          "source": "Reuters"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-04",
-          "headline": "Intesa Says Its Paschi Bid Backed by Top Shareholder Delfin",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-12",
-          "headline": "Monte dei Paschi says Intesa's raised offer still too low",
-          "source": "Reuters",
-          "priceReaction": "MPS and Intesa shares up about 1% in early trading the next day"
-        },
-        {
-          "status": "approved",
-          "date": "2026-10-27",
-          "headline": "Italy's Intesa gets ECB authorisation to take over Monte dei Paschi",
-          "source": "Reuters"
-        },
-        {
-          "status": "approved",
-          "date": "2026-10-29",
-          "headline": "Monte Paschi Investors Reject Banco BPM Bid in Win For Intesa",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "approved",
-          "date": "2026-11-08",
-          "headline": "MPS: Consob gives the go-ahead for Intesa's offer; launch on 24 November",
-          "source": "LaPresse"
         }
       ]
     },
@@ -966,6 +919,54 @@
           "date": "2026-11-26",
           "headline": "I Squared in Advanced Talks to Acquire German Advertiser Stroeer",
           "source": "Reuters (via Global Banking & Finance Review)"
+        }
+      ]
+    },
+    {
+      "id": "fcnca-united-fidelity-acquisition",
+      "ticker": "FCNCA",
+      "counterparty": "United Fidelity Bank (FDIC receivership)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "First Citizens is absorbing the biggest US bank failure since 2024 — ~$5.9bn of assets, 22 branches and about $4.5bn of deposits — at an asset discount of roughly $2.6bn and no deposit premium, repeating its SVB playbook of buying failed-bank franchises cheaply from the FDIC, with the payoff hinging on how the loan book performs.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-11-27",
+          "headline": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
+          "source": "PR Newswire"
+        }
+      ]
+    },
+    {
+      "id": "puig-artessence-acquisition",
+      "ticker": "PUIG.MC",
+      "counterparty": "Artessence (Advent International)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Puig is paying about €1.2bn in debt-funded cash for 75% of the owner of Parfums de Marly and Initio, deepening its bet on high-margin niche fragrance to hit its €8bn+ Vision 2032 revenue target; with options over the last 25% and an earn-out, leverage rises and the deal still needs a Puig shareholder vote before a Q2 2027 close.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-11-27",
+          "headline": "Puig to Pay €1.2 Billion for Control of Parfums de Marly Owner",
+          "source": "Bloomberg"
+        }
+      ]
+    },
+    {
+      "id": "vz-fidium-acquisition",
+      "ticker": "VZ",
+      "counterparty": "Fidium (Searchlight Capital and BCI)",
+      "type": "acquisition",
+      "currentStatus": "rumored",
+      "whyItMatters": "Months after closing its $20bn Frontier takeover, Verizon is reported by the FT to be in talks to pay ~$6bn including debt for Fidium (formerly Consolidated Communications), signalling it will keep spending to buy fiber footprint in New England rather than build it; no deal is signed and another bidder could emerge.",
+      "phases": [
+        {
+          "status": "rumored",
+          "date": "2026-11-27",
+          "headline": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
+          "source": "Bloomberg"
         }
       ]
     }
