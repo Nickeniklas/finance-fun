@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:45:00Z",
+  "generatedAt": "2026-11-30T08:45:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -130,29 +130,6 @@
       ]
     },
     {
-      "id": "sgry-bon-secours-take-private",
-      "ticker": "SGRY",
-      "counterparty": "Bon Secours Mercy Health (HealthSpan Partners)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "HealthSpan (Bon Secours) has lifted its cash price to $25.00 (up to $26.61 with ticking fees if closing slips past 1 March 2027) after an unsolicited rival bid that rose to $28; the board judged that bid not superior on regulatory risk and timing, so holders now weigh a firmer signed floor against a higher but less certain alternative while Bain rolls its ~38.5% stake.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-10-26",
-          "headline": "Surgery Partners to Be Acquired by Bon Secours for $5.7 Billion",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-09",
-          "headline": "Deal fever drove a big day for Surgery Partners",
-          "source": "Finimize",
-          "priceReaction": "+14.01%"
-        }
-      ]
-    },
-    {
       "id": "pcrx-viatris-acquisition",
       "ticker": "PCRX",
       "counterparty": "Viatris (VTRS)",
@@ -209,45 +186,6 @@
       ]
     },
     {
-      "id": "4183-jsr-acquisition",
-      "ticker": "4183.T",
-      "counterparty": "JSR (Japan Investment Corp.)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A reported ¥1.3tn+ (~$8.2bn) purchase of chip-materials maker JSR from state fund JIC would be transformational for Mitsui Chemicals, pivoting it toward semiconductor photoresists at the cost of a much larger balance sheet.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-04",
-          "headline": "Mitsui Chemicals to buy Japan chip material maker JSR for over $8.2bn",
-          "source": "Nikkei Asia"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-09",
-          "headline": "Mitsui Chemicals to buy chip materials firm JSR for $11.6 billion",
-          "source": "Reuters",
-          "priceReaction": "Mitsui Chemicals shares -8.5%"
-        }
-      ]
-    },
-    {
-      "id": "cnh-kobelco-construction-divestiture",
-      "ticker": "CNH",
-      "counterparty": "Kobelco Construction Machinery (Kobe Steel, 5406.T)",
-      "type": "divestiture",
-      "currentStatus": "confirmed",
-      "whyItMatters": "CNH is selling 70% of its sub-scale construction equipment arm (CASE, New Holland Construction) for $700m cash at a $1bn EV and keeping 30%, turning itself into a near pure-play agriculture equipment and precision-tech company.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-09",
-          "headline": "CNH Announces Agreement to Form a Joint Venture by Selling a 70% Interest in its Construction Equipment Business to Kobelco Construction Machinery",
-          "source": "GlobeNewswire"
-        }
-      ]
-    },
-    {
       "id": "bami-credit-agricole-merger",
       "ticker": "BAMI.MI",
       "counterparty": "Crédit Agricole (ACA.PA)",
@@ -267,38 +205,6 @@
           "date": "2026-11-12",
           "headline": "Banco BPM says any Credit Agricole deal would need to reflect loss of takeover appeal",
           "source": "Reuters"
-        }
-      ]
-    },
-    {
-      "id": "rec-cvc-gbl-take-private",
-      "ticker": "REC.MI",
-      "counterparty": "CVC and GBL (Respighi BidCo)",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "CVC and GBL's €53-a-share offer has reportedly reached 91.93% of Recordati after the reopening, clearing the 90% threshold for a squeeze-out, so the remaining float is headed for a forced buy-out and delisting from Euronext Milan rather than a merger vote.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-11-09",
-          "headline": "Recordati: l'Opa sale al 91,93%, titolo va verso il delisting",
-          "source": "Il Sole 24 Ore"
-        }
-      ]
-    },
-    {
-      "id": "scr-greenfire-acquisition",
-      "ticker": "SCR.TO",
-      "counterparty": "Greenfire Resources (GFR.TO)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Strathcona adds Greenfire's oil sands SAGD assets for ~C$2.7-2.9bn including debt with ~C$75m of targeted synergies, while common controller Waterous Energy Fund backs the deal and lifts its Strathcona stake to ~60-64%.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-09",
-          "headline": "Strathcona to Acquire Greenfire in Canadian Oil Sands Deal",
-          "source": "Bloomberg"
         }
       ]
     },
@@ -419,6 +325,12 @@
           "date": "2026-11-24",
           "headline": "SpaceX, Tesla directors negotiate potential $3.5 trillion merger, FT reports",
           "source": "Financial Times (via Reuters)"
+        },
+        {
+          "status": "rumored",
+          "date": "2026-11-29",
+          "headline": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+          "source": "The Wall Street Journal (via Investing.com)"
         }
       ]
     },
@@ -612,13 +524,20 @@
       "counterparty": "TAL Daiichi Life Australia (Dai-ichi Life, 8750.T)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Challenger's ~20% holder Dai-ichi Life has come back with a revised bid for the rest of the annuity provider and been rejected a second time in a month, so a recommendable price now sets the floor for the stock.",
+      "whyItMatters": "Dai-ichi Life's third, non-binding A$12.40-a-share proposal (~A$8.31bn) has won 30 business days of exclusive due diligence to mid-January 2027 plus a five-day matching right, so Challenger is now moving toward a control deal with its ~20% holder, even though the board still says the price falls short and analysts point to A$13+.",
       "phases": [
         {
           "status": "confirmed",
           "date": "2026-11-18",
           "headline": "Challenger Rejects New $4.4 Billion Daiichi Life Takeover Bid",
           "source": "Bloomberg"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
+          "source": "Investing.com (Reuters)",
+          "priceReaction": "Challenger up as much as 1.6% to A$11.89"
         }
       ]
     },
@@ -758,7 +677,7 @@
       "counterparty": "Clariant (CLN.SW) and CD&R",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Ashland's sale process looks set to end in an all-cash exit priced near its current share price, so holders may get certainty but little premium, while Clariant would take on a large US acquisition alongside a private-equity partner.",
+      "whyItMatters": "Clariant has signed a binding all-cash deal at $74 a share (~$4.7bn EV including ~$2.8bn of Ashland debt), backed by top Ashland holder SABIC, that turns it into a consumer-ingredients group; it is funded partly by a ~$957m sale of its Adsorbents unit to Minerals Technologies and a ~CHF1.4-1.5bn CD&R investment for ~30% of Clariant, diluting existing holders, with closing only around end-2027 after shareholder and regulatory votes.",
       "phases": [
         {
           "status": "rumored",
@@ -772,6 +691,13 @@
           "headline": "Ashland edges higher after Clariant confirms takeover talks",
           "source": "Seeking Alpha",
           "priceReaction": "Ashland up about 1% in extended trading"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents",
+          "source": "Clariant (GlobeNewswire)",
+          "priceReaction": "Clariant +2.4%"
         }
       ]
     },
@@ -967,6 +893,22 @@
           "date": "2026-11-27",
           "headline": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
           "source": "Bloomberg"
+        }
+      ]
+    },
+    {
+      "id": "acln-desmi-acquisition",
+      "ticker": "ACLN.SW",
+      "counterparty": "DESMI (One Equity Partners)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Accelleron is paying a ~$545m EV (~14x 2026 EBITDA) for Danish marine pump maker DESMI (~$300m revenue, >40% aftermarket), its biggest deal since listing, adding a second service-heavy marine franchise beside turbochargers but funded by a bridge loan that lifts net leverage to ~1.8x EBITDA, with closing by Q3 2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Accelleron to acquire DESMI, expanding its marine product and service offering",
+          "source": "Accelleron"
         }
       ]
     }
