@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:45:00Z",
+  "generatedAt": "2026-12-01T08:45:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -158,34 +158,6 @@
       ]
     },
     {
-      "id": "lcii-monomoy-takeover-proposal",
-      "ticker": "LCII",
-      "counterparty": "Monomoy Capital Partners",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Monomoy has lifted its unsolicited cash proposal to $104.50 a share and LCI's board has rejected it again, pointing to a standalone DCF above $150; the 18 November vote on the all-stock Patrick Industries merger now decides whether holders take synergy-dependent paper or keep a PE cash bid in play.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-10-28",
-          "headline": "Monomoy Capital Makes Unsolicited Bid for LCI Industries Amid Patrick Merger",
-          "source": "The Shop Mag"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-30",
-          "headline": "LCI rejects unsolicited acquisition bid, affirms support for Patrick merger",
-          "source": "MLex"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-10",
-          "headline": "LCI Rejects Revised Monomoy Buyout Proposal and Reaffirms Patrick Merger",
-          "source": "Panabee"
-        }
-      ]
-    },
-    {
       "id": "bami-credit-agricole-merger",
       "ticker": "BAMI.MI",
       "counterparty": "Crédit Agricole (ACA.PA)",
@@ -205,38 +177,6 @@
           "date": "2026-11-12",
           "headline": "Banco BPM says any Credit Agricole deal would need to reflect loss of takeover appeal",
           "source": "Reuters"
-        }
-      ]
-    },
-    {
-      "id": "wu-intermex-acquisition",
-      "ticker": "WU",
-      "counterparty": "International Money Express (IMXI)",
-      "type": "acquisition",
-      "currentStatus": "abandoned",
-      "whyItMatters": "Western Union walked away from its ~$500m, $16-a-share cash purchase of Intermex after California's DFPI set conditions it called unacceptable, so its US retail-remittance consolidation plan is off; Intermex rejects the termination and is reserving the right to sue for specific performance and damages.",
-      "phases": [
-        {
-          "status": "abandoned",
-          "date": "2026-11-10",
-          "headline": "Western Union Announces Termination of Agreement to Acquire Intermex",
-          "source": "Western Union (Business Wire)"
-        }
-      ]
-    },
-    {
-      "id": "cost-special-dividend-2026",
-      "ticker": "COST",
-      "counterparty": null,
-      "type": "capital-allocation",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A $30-a-share special dividend (~$13.3bn, double the 2024 $15 payout) plus a new $4bn buyback through 2030 returns a large cash pile to holders, showing Costco is choosing to distribute excess capital rather than hold it.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-10",
-          "headline": "Costco Wholesale Corporation Announces Special Cash Dividend and New Stock Repurchase Program",
-          "source": "Costco (SEC 8-K)"
         }
       ]
     },
@@ -804,8 +744,8 @@
       "ticker": "KNTK",
       "counterparty": "Targa Resources (TRGP)",
       "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "Targa buying the ~$9bn Permian gas gathering and processing operator would consolidate Delaware Basin midstream and give Blackstone (48%) and I Squared (19%) an exit after Kinetik's strategic review, with a deal possible as soon as next week but no price reported.",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A signed ~$13.3bn cash-and-stock deal ($26.25 cash + 0.1042 TRGP per share, ~$56) lifts Targa's Permian processing capacity ~25% to ~14 Bcf/d, but the price sits below where takeover speculation had pushed Kinetik, so holders get an exit rather than a premium; close targeted Q1 2027.",
       "phases": [
         {
           "status": "rumored",
@@ -813,6 +753,13 @@
           "headline": "Targa Is Said in Talks to Buy Kinetik in Major Pipeline Tie-Up",
           "source": "Bloomberg",
           "priceReaction": "Kinetik +11.5% after hours; Targa -4%"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Targa to buy Kinetik in US$13.3 billion deal to expand Permian gas footprint",
+          "source": "Reuters (via CTV News)",
+          "priceReaction": "Kinetik -5.7% at close (offer ~6% below Friday's close); Targa +2.9% in morning trade"
         }
       ]
     },
@@ -909,6 +856,22 @@
           "date": "2026-11-30",
           "headline": "Accelleron to acquire DESMI, expanding its marine product and service offering",
           "source": "Accelleron"
+        }
+      ]
+    },
+    {
+      "id": "lind-advance-take-private",
+      "ticker": "LIND",
+      "counterparty": "Advance (Condé Nast owner)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Family-held Advance agreed to take Lindblad private for $41 a share in cash (~$3.2bn EV, 26% premium to the Nov 27 close), putting a fixed exit price on the expedition-cruise operator with board backing and voting/rollover commitments from major holders; close expected spring 2027 pending shareholder and regulatory approval.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Lindblad Expeditions to Be Acquired by Advance in $3.2 Billion Deal",
+          "source": "RusTourismNews (company release, SEC 8-K)"
         }
       ]
     }
