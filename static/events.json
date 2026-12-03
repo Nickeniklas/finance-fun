@@ -825,6 +825,39 @@
           "source": "Nasdaq"
         }
       ]
+    },
+    {
+      "id": "lind-advance-take-private",
+      "ticker": "LIND",
+      "counterparty": "Advance (Condé Nast owner)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A $41-a-share all-cash take-private (~$3.2bn) caps Lindblad's upside near the offer price; holders now trade on deal-completion odds rather than expedition-cruise fundamentals.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-11-30",
+          "headline": "Lindblad Shares Soar As Condé Nast Owner Announces $3.2 Billion Takeover",
+          "source": "Benzinga",
+          "priceReaction": "+24.8% premarket"
+        }
+      ]
+    },
+    {
+      "id": "ng-paulson-donlin-acquisition",
+      "ticker": "NG",
+      "counterparty": "Paulson Advisers (40% of Donlin Gold)",
+      "type": "acquisition",
+      "currentStatus": "closed",
+      "whyItMatters": "NOVAGOLD now owns 100% of Donlin Gold via an all-share deal and re-domiciles as a ~$4.2bn US company, making it a pure single-asset bet on one of the largest undeveloped US gold projects, with Paulson as a major holder.",
+      "phases": [
+        {
+          "status": "closed",
+          "date": "2026-12-01",
+          "headline": "NOVAGOLD Completes Acquisition of Donlin Gold, Consolidating 100% Ownership of an Asset Projected to be America's Largest Single Gold Mine",
+          "source": "EIN Presswire"
+        }
+      ]
     }
   ]
 }
