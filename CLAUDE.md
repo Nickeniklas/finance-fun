@@ -59,6 +59,9 @@ that file when steps land. This section only flags what's in flight or just-chan
   yfinance and is not invoked by the running app, so it doesn't fall under the "only
   the data module talks to providers" hard rule. Schema contract lives in
   `docs/EVENTS_FEATURE.md` (wins over the routine prompt if they disagree).
+  The routine only opens a PR. `.github/workflows/events-automerge.yml` runs
+  `scripts/validate_events.py` and squash-merges it if it touches nothing but
+  the two JSON files.
   **`static/events.html` + `static/events.js`** render both files — fetched directly
   as static JSON via `apiGet()` (no API endpoint, no `data.py` involvement). Digest
   (`whatChanged` + `themes`) renders above the deal list; each deal card shows its

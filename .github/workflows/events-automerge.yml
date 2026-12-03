@@ -1,0 +1,64 @@
+# Validates and squash-merges the daily Events Feed PR opened by the
+# scheduled Claude Code routine (routines/events-feed.md).
+#
+# Only acts on PRs that come from a claude/ branch in this repo, have a title
+# starting with "events: daily update", and change nothing except
+# static/events.json and static/digest.json. Any other PR is left alone.
+
+name: Events Feed auto-merge
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: events-automerge
+  cancel-in-progress: false
+
+jobs:
+  automerge:
+    if: >-
+      startsWith(github.head_ref, 'claude/') &&
+      startsWith(github.event.pull_request.title, 'events: daily update') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: Check the PR only touches the two events files
+        id: scope
+        run: |
+          files=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[].filename')
+          echo "Changed files:"; echo "$files"
+          other=$(echo "$files" | grep -v -x -e 'static/events.json' -e 'static/digest.json' || true)
+          if [ -z "$files" ] || [ -n "$other" ]; then
+            echo "PR changes files outside the events feed; not auto-merging."
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "eligible=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out the PR
+        if: steps.scope.outputs.eligible == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+
+      - name: Validate against docs/EVENTS_FEATURE.md
+        if: steps.scope.outputs.eligible == 'true'
+        run: |
+          git show "${{ github.event.pull_request.base.sha }}:static/events.json" > "$RUNNER_TEMP/base_events.json"
+          python3 scripts/validate_events.py --base "$RUNNER_TEMP/base_events.json"
+
+      - name: Squash-merge
+        if: steps.scope.outputs.eligible == 'true'
+        run: gh pr merge "$PR" --repo "$REPO" --squash --match-head-commit "${{ github.event.pull_request.head.sha }}"
