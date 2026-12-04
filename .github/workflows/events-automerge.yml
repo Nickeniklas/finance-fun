@@ -59,6 +59,6 @@ jobs:
           git show "${{ github.event.pull_request.base.sha }}:static/events.json" > "$RUNNER_TEMP/base_events.json"
           python3 scripts/validate_events.py --base "$RUNNER_TEMP/base_events.json"
 
-      - name: Squash-merge
+      - name: Squash-merge and delete the branch
         if: steps.scope.outputs.eligible == 'true'
-        run: gh pr merge "$PR" --repo "$REPO" --squash --match-head-commit "${{ github.event.pull_request.head.sha }}"
+        run: gh pr merge "$PR" --repo "$REPO" --squash --delete-branch --match-head-commit "${{ github.event.pull_request.head.sha }}"
