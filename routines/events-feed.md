@@ -120,11 +120,20 @@ Regenerate the whole file (it is a snapshot, not a log):
 - Sanity checks: every deal has ≥1 phase; every `currentStatus` equals
   its last phase's status; no two deals share an `id`; all dates are
   YYYY-MM-DD.
+- Run `git show origin/main:static/events.json > /tmp/base_events.json`
+  and then `python scripts/validate_events.py --base /tmp/base_events.json`.
+  It must print `OK`. If it fails, fix the files; the auto-merge Action
+  runs the same script and will not merge a failing PR.
 - Commit both files to your current working branch with message
   "events: daily update YYYY-MM-DD (+N new, +M phases, -K stale)" and
   push the branch.
-- Open a pull request from that branch into main with the same title,
-  then immediately merge it yourself using the GitHub
-  `merge_pull_request` tool (squash merge). Do not wait for review.
-- Delete the branch after merging.
+- Open a pull request from that branch into main with the same title.
+  Do not merge it and do not delete the branch yourself. The
+  `Events Feed auto-merge` GitHub Action (`.github/workflows/events-automerge.yml`)
+  re-runs these checks with `scripts/validate_events.py`, squash-merges
+  the PR and the branch is deleted on merge.
+- Before finishing, check for other open PRs titled "events: daily
+  update …" from earlier runs. If any are open, a previous run did not
+  merge, and today's run started from stale data: say so on the first
+  line of your summary, with the PR numbers.
 - Finish with a 3-line summary of what you did.
