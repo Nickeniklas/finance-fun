@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:45:00Z",
+  "generatedAt": "2026-12-07T08:00:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -52,49 +52,12 @@
       ]
     },
     {
-      "id": "cart-doordash-uber-acquisition",
-      "ticker": "CART",
-      "counterparty": "DoorDash (DASH) and Uber (UBER)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "DoorDash's agreed $65-a-share, mostly cash purchase of Instacart (about $17bn, 26% above the pre-leak price) combines the top US restaurant and grocery delivery apps to take on Walmart and Amazon, but closing is not expected before late 2027 and the deal faces heavy antitrust scrutiny, backed by a $1.25bn break fee DoorDash owes if it fails.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-10-23",
-          "headline": "Instacart in talks with DoorDash and Uber for sale, The Information reports",
-          "source": "Reuters",
-          "priceReaction": "+9%"
-        },
-        {
-          "status": "rumored",
-          "date": "2026-10-26",
-          "headline": "DoorDash in talks to buy Instacart in roughly $17 billion deal, source says",
-          "source": "Reuters",
-          "priceReaction": "Instacart +8%, DoorDash -6%"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-29",
-          "headline": "DoorDash to acquire Instacart in deal valued around $17B, companies announce",
-          "source": "ABC News",
-          "priceReaction": "DoorDash +5.6%, Maplebear -2.2%"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-16",
-          "headline": "DoorDash-Instacart deal to face DOJ review - Reuters",
-          "source": "Reuters"
-        }
-      ]
-    },
-    {
       "id": "ina-avid-takeover-proposal",
       "ticker": "INA.AX",
       "counterparty": "AVID Property Group",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "AVID (backed by Mubadala and Brookfield) and Warburg Pincus are now level at A$5.55 a security in a non-exclusive process with binding offers due 8 December, so Ingenia's price and its decision on the competition-cleared Peet deal (A$10m break fee) are set by an open auction rather than AVID's matching rights.",
+      "whyItMatters": "With Warburg Pincus out, AVID (backed by Mubadala and Brookfield) is the only bidder left at A$5.60 a security (including a 5c dividend), with a binding offer due 9 December; without an auction, Ingenia's choice narrows to AVID's terms or its competition-cleared Peet deal (A$10m break fee).",
       "phases": [
         {
           "status": "confirmed",
@@ -126,6 +89,13 @@
           "date": "2026-11-16",
           "headline": "Ingenia Opens Process to AVID and Warburg at $5.55 Cash Proposal",
           "source": "StockWireX"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-07",
+          "headline": "Warburg Pincus abandons $2.28b Ingenia bid, leaving AVID as last suitor standing",
+          "source": "Business News Australia",
+          "priceReaction": "-13.1% by 10:54am AEDT"
         }
       ]
     },
@@ -208,28 +178,6 @@
       ]
     },
     {
-      "id": "fang-double-eagle-acquisition",
-      "ticker": "FANG",
-      "counterparty": "Double Eagle V (EnCap Investments)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Diamondback has signed to buy out the 40% of its Double Eagle partnership it did not own, paying about 15.56m shares plus $2.15bn cash for ~176,000 net core Midland acres at ~4.0x 2027 EBITDA; it is a second Double Eagle deal in under two years that deepens Permian inventory but adds share dilution and credit-facility or term-loan debt, with closing targeted for 21 December.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-15",
-          "headline": "Diamondback in Talks to Acquire Double Eagle for $5 Billion in Permian Deal",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-16",
-          "headline": "Diamondback Energy, Inc. Announces Core Midland Basin Acquisition",
-          "source": "Diamondback Energy (SEC 8-K)"
-        }
-      ]
-    },
-    {
       "id": "avio-iceye-takeover-offer",
       "ticker": "AVIO.MI",
       "counterparty": "ICEYE (Finland)",
@@ -247,54 +195,6 @@
       ]
     },
     {
-      "id": "hzn-northwestern-merger",
-      "ticker": "HZN",
-      "counterparty": "NorthWestern Energy Group (NWE)",
-      "type": "merger",
-      "currentStatus": "closed",
-      "whyItMatters": "The all-stock Black Hills–NorthWestern merger (0.98 Black Hills share per NorthWestern share) has closed after a 3-2 Montana PSC approval, creating Bright Horizon Energy, an eight-state regulated electric and gas utility with 2.2m customers now trading as NYSE: HZN under NorthWestern's CEO.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-11-16",
-          "headline": "Bright Horizon completes acquisition of NorthWestern Energy, begins trading as NYSE:HZN",
-          "source": "Investing.com"
-        }
-      ]
-    },
-    {
-      "id": "cvx-beacon-offshore-acquisition",
-      "ticker": "CVX",
-      "counterparty": "Beacon Offshore Energy (Blackstone)",
-      "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "A majority stake in Beacon (~70 deepwater leases, ~400,000 gross acres, valued near $5bn) would deepen Chevron's Gulf of America push toward its 300,000 boe/d target after Hess, adding producing deepwater barrels without a big-ticket corporate bid.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-16",
-          "headline": "Chevron closes in on $5 billion Beacon deal, FT reports",
-          "source": "Financial Times (via Reuters)"
-        }
-      ]
-    },
-    {
-      "id": "aon-usi-acquisition",
-      "ticker": "AON",
-      "counterparty": "USI Insurance Services (KKR)",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "The $17bn all-cash purchase of the tenth-largest US broker (~$3bn revenue) makes Aon the leading US middle-market broker and adds excess-and-surplus exposure, but loads the balance sheet and makes integration execution the key driver of Aon's earnings story through 2027.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-11-16",
-          "headline": "Aon Completes Acquisition of USI to Establish the Premier U.S. Middle-Market Platform",
-          "source": "Business Wire"
-        }
-      ]
-    },
-    {
       "id": "panw-applied-compute-acquisition",
       "ticker": "PANW",
       "counterparty": "Applied Compute",
@@ -307,23 +207,6 @@
           "date": "2026-11-18",
           "headline": "Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion",
           "source": "SecurityWeek"
-        }
-      ]
-    },
-    {
-      "id": "t-quebecor-takeover-proposal",
-      "ticker": "T.TO",
-      "counterparty": "Quebecor (QBR-B.TO)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Quebecor's non-binding C$6.35 cash plus 0.17 share proposal (~C$19.45, a ~60% premium) would cut Canada's national wireless carriers from four to three, but Telus says the regulatory path is unspecified and its holders would supply most of the value for a minority vote — and BCE is now reported to be circling.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-16",
-          "headline": "Quebecor makes offer for Telus worth $31 billion",
-          "source": "BNN Bloomberg (The Canadian Press)",
-          "priceReaction": "Telus up more than 24% in early Toronto trading; Quebecor down as much as 14.4% intraday"
         }
       ]
     },
@@ -346,22 +229,6 @@
           "date": "2026-11-26",
           "headline": "UniCredit receives KNF approvals regarding the Offer on Commerzbank, announces fulfilment of the Offer Conditions and calls for EGM",
           "source": "UniCredit"
-        }
-      ]
-    },
-    {
-      "id": "cnq-advantage-energy-acquisition",
-      "ticker": "CNQ",
-      "counterparty": "Advantage Energy (AAV.TO)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Canadian Natural is paying C$13.55 cash (25% premium, ~C$2.53bn including debt) for ~79,000 boe/d of Montney and Charlie Lake gas-weighted production, funded from cash and credit while keeping its free-cash-flow payout policy intact.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-16",
-          "headline": "Canadian Natural buying Advantage Energy in deal valued at $2.53B, including debt",
-          "source": "The Canadian Press (via BOE Report)"
         }
       ]
     },
