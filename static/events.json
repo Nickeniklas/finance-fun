@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:00:00Z",
+  "generatedAt": "2026-12-08T08:00:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -100,34 +100,6 @@
       ]
     },
     {
-      "id": "pcrx-viatris-acquisition",
-      "ticker": "PCRX",
-      "counterparty": "Viatris (VTRS)",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "Viatris's $36.50-a-share cash offer (about $1.65bn, a roughly 45% premium) gives Pacira holders a clean exit and moves Viatris beyond generics into branded non-opioid pain care, funded mostly from cash on hand.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-10-08",
-          "headline": "Viatris to buy pain therapy maker Pacira BioSciences for $1.65 billion",
-          "source": "Reuters"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-30",
-          "headline": "Viatris Announces Commencement of Tender Offer to Acquire Pacira BioSciences, Inc.",
-          "source": "Viatris"
-        },
-        {
-          "status": "closed",
-          "date": "2026-11-17",
-          "headline": "Viatris Completes Acquisition of Pacira BioSciences",
-          "source": "Viatris"
-        }
-      ]
-    },
-    {
       "id": "jd-ceconomy-acquisition",
       "ticker": "JD",
       "counterparty": "CECONOMY (CEC.DE)",
@@ -154,7 +126,7 @@
       "ticker": "TSLA",
       "counterparty": "SpaceX",
       "type": "merger",
-      "currentStatus": "rumored",
+      "currentStatus": "abandoned",
       "whyItMatters": "A SpaceX–Tesla combination would fold Tesla shareholders into Musk's rocket, satellite and AI empire, turning the exchange ratio and Tesla's majority-of-outstanding-shares vote requirement into the key value questions.",
       "phases": [
         {
@@ -174,23 +146,13 @@
           "date": "2026-11-29",
           "headline": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
           "source": "The Wall Street Journal (via Investing.com)"
-        }
-      ]
-    },
-    {
-      "id": "avio-iceye-takeover-offer",
-      "ticker": "AVIO.MI",
-      "counterparty": "ICEYE (Finland)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Finnish satellite maker ICEYE's €41-a-share all-cash tender offer (~€2.05bn, ~21% premium) would take Europe's Vega rocket maker private and delist it, but needs two-thirds acceptance, Italian golden-power and French and UK clearances, and the stance of ~18% holder Leonardo.",
-      "phases": [
+        },
         {
-          "status": "confirmed",
-          "date": "2026-11-17",
-          "headline": "Avio shares surge after Iceye makes €2.05 billion takeover bid",
-          "source": "Investing.com",
-          "priceReaction": "Avio +13%+"
+          "status": "abandoned",
+          "date": "2026-12-07",
+          "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "source": "CNBC",
+          "priceReaction": "-12.3% in early trading"
         }
       ]
     },
@@ -252,22 +214,6 @@
           "headline": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
           "source": "Investing.com (Reuters)",
           "priceReaction": "Challenger up as much as 1.6% to A$11.89"
-        }
-      ]
-    },
-    {
-      "id": "ac-ennismore-minority-buyout",
-      "ticker": "AC.PA",
-      "counterparty": "Ennismore minority holders (Sharan Pasricha and Q Lifestyle Company)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Accor is shelving the Ennismore IPO and paying ~€1.6bn in tranches through January 2028 (~18x 2027 EBITDA) to own its lifestyle arm outright, a unit that is only ~5% of rooms but ~20% of EBITDA, funded by disposals, debt and partly shares while keeping its buyback and investment-grade rating.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-17",
-          "headline": "Accor to Buy Out Ennismore Partners for $1.8 Billion — No IPO for Now",
-          "source": "Skift"
         }
       ]
     },
@@ -612,7 +558,7 @@
       "ticker": "VZ",
       "counterparty": "Fidium (Searchlight Capital and BCI)",
       "type": "acquisition",
-      "currentStatus": "rumored",
+      "currentStatus": "confirmed",
       "whyItMatters": "Months after closing its $20bn Frontier takeover, Verizon is reported by the FT to be in talks to pay ~$6bn including debt for Fidium (formerly Consolidated Communications), signalling it will keep spending to buy fiber footprint in New England rather than build it; no deal is signed and another bidder could emerge.",
       "phases": [
         {
@@ -620,6 +566,12 @@
           "date": "2026-11-27",
           "headline": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
           "source": "Bloomberg"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-07",
+          "headline": "Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum",
+          "source": "Verizon (GlobeNewswire)"
         }
       ]
     },
@@ -799,6 +751,56 @@
           "headline": "Samsung Nears $15 Billion Deal for Modexus",
           "source": "Bloomberg",
           "priceReaction": "+62% after hours"
+        }
+      ]
+    },
+    {
+      "id": "bkv-sm-energy-eagle-ford-acquisition",
+      "ticker": "BKV",
+      "counterparty": "SM Energy (SM)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A ~$2bn buy of ~95,000 net Eagle Ford acres roughly doubles BKV's liquids output and about doubles its upstream-plus-midstream EBITDAX, turning a gas-weighted Barnett/Marcellus player into a three-basin producer with Gulf Coast LNG exposure.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-07",
+          "headline": "BKV Corporation Announces Transformative Agreement to Acquire Eagle Ford Shale Upstream Assets",
+          "source": "BKV"
+        }
+      ]
+    },
+    {
+      "id": "bhf-aquarian-acquisition",
+      "ticker": "BHF",
+      "counterparty": "Aquarian",
+      "type": "acquisition",
+      "currentStatus": "abandoned",
+      "whyItMatters": "Brighthouse's $70-a-share, $4.1bn cash sale is dead after Aquarian failed to line up binding financing by the outside date, stripping the takeover floor from the stock while the board says it will keep pursuing a sale.",
+      "phases": [
+        {
+          "status": "abandoned",
+          "date": "2026-12-07",
+          "headline": "Brighthouse Financial slumps 19% as Aquarian merger is terminated",
+          "source": "Seeking Alpha",
+          "priceReaction": "-19%"
+        }
+      ]
+    },
+    {
+      "id": "mat-authentic-brands-acquisition",
+      "ticker": "MAT",
+      "counterparty": "Authentic Brands Group",
+      "type": "acquisition",
+      "currentStatus": "rumored",
+      "whyItMatters": "Authentic is lining up toy maker Zuru to run Mattel's product lines while it licenses Barbie and other IP, a structure that makes a ~$6bn-plus (> $20/share) takeover more workable, though Mattel has not decided to sell.",
+      "phases": [
+        {
+          "status": "rumored",
+          "date": "2026-12-07",
+          "headline": "Authentic Brands Considers Zuru as Partner in Potential Mattel Acquisition",
+          "source": "Bloomberg",
+          "priceReaction": "+5.7%"
         }
       ]
     }
