@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:00:00Z",
+  "generatedAt": "2026-12-09T08:00:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -157,22 +157,6 @@
       ]
     },
     {
-      "id": "panw-applied-compute-acquisition",
-      "ticker": "PANW",
-      "counterparty": "Applied Compute",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Palo Alto is issuing ~$4.5bn of stock for an AI startup, its second multi-billion AI-era deal after Chronosphere, betting that securing open-weight and agentic AI deployments becomes a core platform line — at the cost of dilution and a close not expected until fiscal Q3 2027.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-18",
-          "headline": "Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion",
-          "source": "SecurityWeek"
-        }
-      ]
-    },
-    {
       "id": "cbk-unicredit-takeover",
       "ticker": "CBK.DE",
       "counterparty": "UniCredit (UCG.MI)",
@@ -214,22 +198,6 @@
           "headline": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
           "source": "Investing.com (Reuters)",
           "priceReaction": "Challenger up as much as 1.6% to A$11.89"
-        }
-      ]
-    },
-    {
-      "id": "lcii-patrick-merger",
-      "ticker": "LCII",
-      "counterparty": "Patrick Industries (PATK)",
-      "type": "merger",
-      "currentStatus": "approved",
-      "whyItMatters": "~98% of LCI votes cast backed the all-stock Patrick combination despite Monomoy's $104.50 cash approach, locking holders into a synergy-dependent RV-components giant that now needs only regulatory clearance, targeted for H1 2027.",
-      "phases": [
-        {
-          "status": "approved",
-          "date": "2026-11-18",
-          "headline": "LCI Stockholders Approve Merger Proposal, Pending Regulatory Approval",
-          "source": "TipRanks"
         }
       ]
     },
@@ -605,6 +573,12 @@
           "headline": "Safran Confirms Advanced Talks to Acquire Controlling Stake in Theon International",
           "source": "MarketScreener",
           "priceReaction": "Theon shares up more than 40%"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-03",
+          "headline": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",
+          "source": "Safran"
         }
       ]
     },
@@ -710,7 +684,7 @@
       "ticker": "NST.AX",
       "counterparty": "Gold Fields (GFI)",
       "type": "acquisition",
-      "currentStatus": "confirmed",
+      "currentStatus": "abandoned",
       "whyItMatters": "Gold Fields is back with a non-binding A$38.5bn cash-and-scrip proposal (A$26.83 a share implied, 11% premium) seeking four weeks of exclusive due diligence; Northern Star has taken no view and Bloomberg reports it leans toward rejecting, so the shares now trade on whether Gold Fields raises again.",
       "phases": [
         {
@@ -718,6 +692,13 @@
           "date": "2026-12-03",
           "headline": "Northern Star says no view yet on Gold Fields' revised $25.6bn offer",
           "source": "Mining Weekly (Reuters)"
+        },
+        {
+          "status": "abandoned",
+          "date": "2026-12-08",
+          "headline": "Gold Fields Withdraws Northern Star Offer After Rejection",
+          "source": "Bloomberg",
+          "priceReaction": "Northern Star -9.6%"
         }
       ]
     },
@@ -742,7 +723,7 @@
       "ticker": "MOD",
       "counterparty": "Samsung Electronics (005930.KS)",
       "type": "acquisition",
-      "currentStatus": "rumored",
+      "currentStatus": "confirmed",
       "whyItMatters": "A ~$15bn all-cash deal would roughly double Modexus' ~$7.6bn market value and, as Korea's largest-ever overseas acquisition, put Samsung directly into data-center cooling against Vertiv, Daikin and LG.",
       "phases": [
         {
@@ -751,6 +732,13 @@
           "headline": "Samsung Nears $15 Billion Deal for Modexus",
           "source": "Bloomberg",
           "priceReaction": "+62% after hours"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-08",
+          "headline": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+          "source": "Bloomberg",
+          "priceReaction": "Modexus +23% after hours; Samsung -2.5%"
         }
       ]
     },
@@ -801,6 +789,22 @@
           "headline": "Authentic Brands Considers Zuru as Partner in Potential Mattel Acquisition",
           "source": "Bloomberg",
           "priceReaction": "+5.7%"
+        }
+      ]
+    },
+    {
+      "id": "bmps-intesa-takeover",
+      "ticker": "BMPS.MI",
+      "counterparty": "Intesa Sanpaolo (ISP.MI)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Intesa's 'best and final' cash-and-share offer (1.664 Intesa shares plus €1.55 cash if 90% is tendered, €1.25 otherwise) puts an ~18.6% premium ceiling on MPS, and the open question is whether Delfin and Caltagirone tender before the 22 January deadline, which would also force a follow-on bid for Mediobanca.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-08",
+          "headline": "Intesa rilancia sull'Opas Mps: 1,55 euro in contanti se le adesioni raggiungono il 90%",
+          "source": "Il Sole 24 Ore"
         }
       ]
     }
