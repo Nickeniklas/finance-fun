@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:00:00Z",
+  "generatedAt": "2026-12-10T08:00:00Z",
   "events": [
     {
       "id": "evk-basf-acquisition",
@@ -805,6 +805,40 @@
           "date": "2026-12-08",
           "headline": "Intesa rilancia sull'Opas Mps: 1,55 euro in contanti se le adesioni raggiungono il 90%",
           "source": "Il Sole 24 Ore"
+        }
+      ]
+    },
+    {
+      "id": "nex-viakable-acquisition",
+      "ticker": "NEX.PA",
+      "counterparty": "Viakable (Xignux)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Nexans' largest-ever deal lifts sales by over 35% and shifts its mix toward US electrification, but at ~11x EBITDA funded by a ~€2.1bn rights issue plus ~€2bn of new bonds, so existing holders face dilution and higher leverage.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-09",
+          "headline": "Nexans shares slump 20% on $4.4 billion deal for cable maker Viakable",
+          "source": "Reuters",
+          "priceReaction": "-20% in early Paris trading"
+        }
+      ]
+    },
+    {
+      "id": "nxt-goodman-digital-realty-stake",
+      "ticker": "NXT.AX",
+      "counterparty": "Goodman Group (GMG.AX) and Digital Realty (DLR), via Ackland Investments",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Two strategic data-centre players now sit at the 19.9% takeover threshold after paying A$12.25 a share, putting a floor under any bid in the next four months and pushing NEXTDC toward a full control contest.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-10",
+          "headline": "NEXTDC shares surge as board says Goodman-led stake undervalues company",
+          "source": "Reuters",
+          "priceReaction": "+18.2% to A$12.26"
         }
       ]
     }
