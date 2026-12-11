@@ -1,63 +1,13 @@
 {
-  "generatedAt": "2026-12-10T08:00:00Z",
+  "generatedAt": "2026-12-11T08:00:00Z",
   "events": [
-    {
-      "id": "evk-basf-acquisition",
-      "ticker": "EVK.DE",
-      "counterparty": "BASF (BAS.DE)",
-      "type": "acquisition",
-      "currentStatus": "abandoned",
-      "whyItMatters": "A BASF takeover of Evonik would be the biggest consolidation in German chemicals in years, and RAG-Stiftung's roughly 43.8% stake -- not Evonik's board, which says there are no talks -- decides whether it happens.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-09-25",
-          "headline": "BASF Made Merger Proposal to German Rival Evonik, FT Reports",
-          "source": "Bloomberg",
-          "priceReaction": "Evonik up as much as 11% intraday, closed +7.2%; BASF down as much as 3.4%"
-        },
-        {
-          "status": "rumored",
-          "date": "2026-09-28",
-          "headline": "Germany's Evonik rejects BASF's $11.7 billion bid, sources say",
-          "source": "Reuters",
-          "priceReaction": "Evonik +2.4% to EUR19.84; BASF little changed after a 3.6% fall on Friday"
-        },
-        {
-          "status": "rumored",
-          "date": "2026-10-09",
-          "headline": "BASF erwägt besseres Angebot für Evonik - Insider",
-          "source": "Reuters"
-        },
-        {
-          "status": "rumored",
-          "date": "2026-10-23",
-          "headline": "BASF raises Evonik offer to €24 a share, sources say",
-          "source": "Reuters",
-          "priceReaction": "Evonik +2.7% at close (up as much as 5.2% intraday)"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-10-30",
-          "headline": "Evonik Leaves Opening After Turning Down BASF Takeover Talks",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "abandoned",
-          "date": "2026-11-19",
-          "headline": "BASF ends efforts to acquire Evonik and reaffirms disciplined approach to capital allocation",
-          "source": "BASF",
-          "priceReaction": "Evonik -16% to €18.30 at close; BASF up as much as 2.9%"
-        }
-      ]
-    },
     {
       "id": "ina-avid-takeover-proposal",
       "ticker": "INA.AX",
       "counterparty": "AVID Property Group",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "With Warburg Pincus out, AVID (backed by Mubadala and Brookfield) is the only bidder left at A$5.60 a security (including a 5c dividend), with a binding offer due 9 December; without an auction, Ingenia's choice narrows to AVID's terms or its competition-cleared Peet deal (A$10m break fee).",
+      "whyItMatters": "AVID has told Ingenia it cannot proceed at A$5.60 a security and won't bid on terms that good, a day after Warburg Pincus walked, so no bidder remains at the old price; AVID keeps due-diligence access but the formal process has ended, making Ingenia's A$1.27bn Peet acquisition more likely to go ahead.",
       "phases": [
         {
           "status": "confirmed",
@@ -96,6 +46,12 @@
           "headline": "Warburg Pincus abandons $2.28b Ingenia bid, leaving AVID as last suitor standing",
           "source": "Business News Australia",
           "priceReaction": "-13.1% by 10:54am AEDT"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-08",
+          "headline": "Update on AVID non-exclusive proposal",
+          "source": "Ingenia Communities (ASX)"
         }
       ]
     },
@@ -202,23 +158,6 @@
       ]
     },
     {
-      "id": "bill-tpg-take-private",
-      "ticker": "BILL",
-      "counterparty": "TPG (with Corpay)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "TPG's $63.25-a-share cash take-private (~$6bn equity, 31% over the 60-day VWAP) caps BILL's upside at a price still worth only a fraction of its 2021 peak, while Corpay's ~33% minority stake makes it a strategic payments consolidation as much as a sponsor buyout; closing targeted for 1H 2027 pending holder and regulatory votes.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-19",
-          "headline": "BILL Agrees to be Acquired by TPG in Partnership with Corpay",
-          "source": "TPG",
-          "priceReaction": "-3.3% to $62.00 after hours, after ~19% run-up on the FT report earlier in the week"
-        }
-      ]
-    },
-    {
       "id": "crwd-zscaler-acquisition",
       "ticker": "CRWD",
       "counterparty": "Zscaler (ZS)",
@@ -285,23 +224,6 @@
           "date": "2026-11-20",
           "headline": "MasTec Completes the Previously Announced Acquisition of Murphy Corporation",
           "source": "Business Wire"
-        }
-      ]
-    },
-    {
-      "id": "intu-mailchimp-divestiture",
-      "ticker": "INTU",
-      "counterparty": "Bending Spoons",
-      "type": "divestiture",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Intuit is selling Mailchimp for a $3.68bn EV — under a third of the ~$12bn it paid in 2021 — conceding the shrinking marketing unit failed, and will recycle the ~$3.3bn cash into buybacks after an early-2027 close.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-19",
-          "headline": "Intuit to Sell Mailchimp to Bending Spoons",
-          "source": "Intuit",
-          "priceReaction": "-10% after hours, mostly on quarterly results"
         }
       ]
     },
@@ -839,6 +761,39 @@
           "headline": "NEXTDC shares surge as board says Goodman-led stake undervalues company",
           "source": "Reuters",
           "priceReaction": "+18.2% to A$12.26"
+        }
+      ]
+    },
+    {
+      "id": "vnda-bausch-takeover-proposal",
+      "ticker": "VNDA",
+      "counterparty": "Bausch Health (BHC)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Bausch has gone public with an unsolicited $7-a-share all-cash bid (~64% premium) for Vanda's psychiatry portfolio (Fanapt, Hetlioz); the board rejected it and adopted a 10% poison pill, so the stock now trades between a rejected floor and whether Bausch raises or goes hostile.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-10",
+          "headline": "Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach",
+          "source": "Investing.com",
+          "priceReaction": "+40%"
+        }
+      ]
+    },
+    {
+      "id": "lion-mediawan-merger",
+      "ticker": "LION",
+      "counterparty": "Mediawan",
+      "type": "merger",
+      "currentStatus": "rumored",
+      "whyItMatters": "Reuters says Mediawan is in early talks to merge with the ~$4bn Hunger Games/John Wick studio in a deal that keeps the combined group listed and includes ~$2bn of cash from outside investors, reopening a sale process after Legendary's earlier approach fell short on price; no deal is assured.",
+      "phases": [
+        {
+          "status": "rumored",
+          "date": "2026-12-10",
+          "headline": "Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
+          "source": "Reuters (via MarketScreener)"
         }
       ]
     }
