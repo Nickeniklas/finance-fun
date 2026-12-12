@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T08:00:00Z",
+  "generatedAt": "2026-12-12T08:00:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
       "ticker": "INA.AX",
       "counterparty": "AVID Property Group",
       "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "AVID has told Ingenia it cannot proceed at A$5.60 a security and won't bid on terms that good, a day after Warburg Pincus walked, so no bidder remains at the old price; AVID keeps due-diligence access but the formal process has ended, making Ingenia's A$1.27bn Peet acquisition more likely to go ahead.",
+      "currentStatus": "abandoned",
+      "whyItMatters": "With AVID declining to lodge a binding offer by the 15 December deadline days after Warburg Pincus walked, no bidder remains for the whole of Ingenia, removing the takeover floor and leaving the stock to trade on its own A$1.27bn Peet acquisition and a separate A$1.09bn Discovery Parks offer for its holidays arm.",
       "phases": [
         {
           "status": "confirmed",
@@ -52,6 +52,13 @@
           "date": "2026-12-08",
           "headline": "Update on AVID non-exclusive proposal",
           "source": "Ingenia Communities (ASX)"
+        },
+        {
+          "status": "abandoned",
+          "date": "2026-12-11",
+          "headline": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
+          "source": "Bloomberg",
+          "priceReaction": "as much as -27% intraday; about -23% to A$3.37"
         }
       ]
     },
@@ -205,29 +212,6 @@
       ]
     },
     {
-      "id": "mtz-murphy-acquisition",
-      "ticker": "MTZ",
-      "counterparty": "Murphy Corporation",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "MasTec is paying ~$1.25bn cash (~9x EBITDA plus a 3-year earnout) for a union mechanical/HVAC contractor, its second big 2026 buy after Superior, pushing further from pipelines into data-centre, pharma and defence building work — investors sold the added leverage.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-20",
-          "headline": "MasTec to Acquire Murphy Corporation for Approximately $1.25 Billion in Cash",
-          "source": "MasTec",
-          "priceReaction": "-10% to $147.98"
-        },
-        {
-          "status": "closed",
-          "date": "2026-11-20",
-          "headline": "MasTec Completes the Previously Announced Acquisition of Murphy Corporation",
-          "source": "Business Wire"
-        }
-      ]
-    },
-    {
       "id": "ash-clariant-cdr-acquisition",
       "ticker": "ASH",
       "counterparty": "Clariant (CLN.SW) and CD&R",
@@ -344,7 +328,7 @@
       "counterparty": "Altria (MO)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Altria has confirmed it is weighing a likely all-cash offer for Imperial Brands and is talking to a third party, reportedly Japan Tobacco, about buying part of the business, putting a bid floor under the stock until the 24 December put-up-or-shut-up deadline, though Imperial says it has received no approach.",
+      "whyItMatters": "Altria has confirmed it is weighing a likely all-cash offer for Imperial Brands, and Nikkei now reports Japan Tobacco will join it in a joint proposal that would split Imperial's businesses between them and ease antitrust objections, putting a bid floor under the stock until the 24 December put-up-or-shut-up deadline, though Imperial says it has received no approach.",
       "phases": [
         {
           "status": "confirmed",
@@ -352,6 +336,12 @@
           "headline": "Altria Response to Media Speculation on Possible Offer for Imperial Brands plc",
           "source": "Altria (Business Wire)",
           "priceReaction": "Imperial +14.85% at close (up as much as 17.6% intraday)"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-11",
+          "headline": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+          "source": "Investing.com (Reuters)"
         }
       ]
     },
@@ -400,14 +390,21 @@
       "ticker": "SAX.DE",
       "counterparty": "I Squared Capital",
       "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "Reuters says I Squared is in advanced talks to buy Ströer, reviving a buyout that stalled earlier in 2026 after Blackstone left and an Infravia arrangement fell through; with founders Udo Müller (~24%) and Dirk Ströer (~20%) holding the key stakes and the shares down over 30% since January 2025 (~€2.1bn market value), any deal may involve rollovers or a partial buyout rather than a clean cash premium for all holders.",
+      "currentStatus": "confirmed",
+      "whyItMatters": "I Squared and InfraVia (via Lighthouse BidCo) have announced a €44.75-a-share all-cash offer (~€2.5bn equity, 39% over the undisturbed April price) backed by founders Udo Müller and Dirk Ströer's ~44%, so the shares now trade just under a cash ceiling, with a 65% acceptance threshold, an offer document due in January and closing targeted for Q2 2027.",
       "phases": [
         {
           "status": "rumored",
           "date": "2026-11-26",
           "headline": "I Squared in Advanced Talks to Acquire German Advertiser Stroeer",
           "source": "Reuters (via Global Banking & Finance Review)"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-09",
+          "headline": "EQS-WpÜG: Übernahmeangebot; Zielgesellschaft: Ströer SE & Co. KGaA; Bieter: Lighthouse BidCo GmbH",
+          "source": "EQS",
+          "priceReaction": "up almost 7% to €43.90 on Xetra (as much as +8.3% intraday)"
         }
       ]
     },
@@ -794,6 +791,45 @@
           "date": "2026-12-10",
           "headline": "Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
           "source": "Reuters (via MarketScreener)"
+        }
+      ]
+    },
+    {
+      "id": "min-posco-lithium-partnership",
+      "ticker": "MIN.AX",
+      "counterparty": "POSCO Holdings (005490.KS)",
+      "type": "partnership",
+      "currentStatus": "closed",
+      "whyItMatters": "POSCO has paid US$765m cash for 30% of LithCo, the vehicle holding MinRes' 50% stakes in the Wodgina and Mt Marion lithium mines, giving the heavily indebted MinRes cash to retire high-coupon notes and cut interest costs, at the price of ceding 30% of its lithium upside while it stays operator.",
+      "phases": [
+        {
+          "status": "closed",
+          "date": "2026-12-11",
+          "headline": "MinRes and POSCO Holdings complete lithium partnership",
+          "source": "Mineral Resources (ASX)",
+          "priceReaction": "down almost 5% to about A$39.21 in a weaker market"
+        }
+      ]
+    },
+    {
+      "id": "kakaku-eqt-take-private",
+      "ticker": "2371.T",
+      "counterparty": "EQT consortium",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "After a seven-month bidding war with SoftBank's LY and Bain, EQT's raised ¥3,750-a-share tender offer now has KDDI's unconditional support (KDDI and Digital Garage hold ~38%) and the Kakaku.com board's recommendation, making a take-private of the Tabelog operator at that price likely when the offer closes on 23 December.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-09",
+          "headline": "EQT consortium raises offer for Kakaku.com to JPY 3,750 per share",
+          "source": "EQT"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-11",
+          "headline": "Kakaku.com's board backs the ¥3,750 bid",
+          "source": "Tokyo Brief"
         }
       ]
     }
