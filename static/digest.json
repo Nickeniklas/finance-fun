@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "whatChanged": [
-    "NEW: Advent International and Bain Capital made a 705.4p-a-share, ~£8.8bn take-private proposal for Melrose Industries (MRO.L), which its board would recommend if made firm; shares rose ~23%",
-    "NEW: Reuters reports Couche-Tard (ATD.TO) is in exclusive talks to buy US convenience chain Cumberland Farms for about $8bn, with a deal possible before Christmas",
-    "NEW: Reuters reports Blackstone and CD&R are working with advisers on possible bids for Magnum Ice Cream (MICC.AS)"
+    "NEW: Expro (XPRO) agreed to buy Baker Hughes' subsea and surface pressure systems business for ~$3.5bn in cash, preferred and ordinary shares, leaving Baker Hughes with ~47% of the combined company; closing expected H2 2027",
+    "NEW: BP agreed to sell its UK North Sea business (ETAP, Clair, Clair Ridge, Glen Lyon) to Serica Energy for $2.45bn upfront plus up to $1.15bn contingent, with decommissioning liabilities transferring; completion targeted by end-2027",
+    "DROPPED: 3 stale deals"
   ],
   "themes": [
     {
       "label": "Public-to-private buyout offers on listed companies",
       "note": "Sponsors, strategics and insiders keep trying to take listed businesses off public markets, and financing and shareholders keep deciding the outcome. I Squared and InfraVia have launched a €44.75-a-share, ~€2.5bn cash offer for Ströer with its founders' ~44% behind it (sax-i-squared-take-private). EQT's raised ¥3,750 tender offer for Kakaku.com now has KDDI's unconditional support and the board's recommendation (kakaku-eqt-take-private). Apollo and CPP Investments agreed a fully equity-committed C$85-a-share, ~C$14bn take-private of Capital Power (cpx-apollo-cpp-take-private). Advance, the private owner of Condé Nast, agreed a $41-a-share, ~$3.2bn all-cash take-private of Lindblad Expeditions (lind-advance-take-private). JD.com, which already controls 59.8% of Ceconomy, has launched a cash delisting offer for the rest (jd-ceconomy-acquisition). Challenger has granted its ~20% holder Dai-ichi Life exclusive due diligence after a third, A$12.40-a-share proposal (cgf-daiichi-life-takeover-proposal). GTCR, Global Payments' largest holder, is lining up Blackstone, Warburg Pincus and Apollo to back a ~$50bn take-private (gpn-gtcr-take-private). Authentic Brands is weighing Zuru as an operating partner for a possible Mattel takeover (mat-authentic-brands-acquisition). Bausch Health has gone public with a rejected $7-a-share all-cash bid for Vanda Pharmaceuticals (vnda-bausch-takeover-proposal). Advent International and Bain Capital have made a ~£8.8bn, 705.4p-a-share proposal for Melrose that the board would recommend if made firm (mro-advent-bain-take-private), and Blackstone and CD&R are working with advisers on possible bids for Magnum Ice Cream (micc-blackstone-cdr-take-private). Not every buyer gets there: Aquarian's $4.1bn Brighthouse deal died when it could not line up binding financing (bhf-aquarian-acquisition), and AVID has now declined to make a binding offer for Ingenia after Warburg Pincus walked away, leaving no bidder (ina-avid-takeover-proposal).",
-      "streak": 140
+      "streak": 141
     },
     {
       "label": "Signed M&A deals hitting regulatory or legal roadblocks",
-      "note": "Regulators, courts, governments and supervisors, not the parties, keep setting deal timelines. The FTC, seven states and Canada's Competition Bureau are suing to block Cintas' $5.5bn UniFirst takeover, putting the deal on hold (unf-cintas-acquisition). Verizon's newly signed ~$6.5bn Fidium deal is not expected to close until early 2028 pending approvals (vz-fidium-acquisition). Targa's $13.3bn Kinetik deal carries an outside date that extends to May 2028 if antitrust is the only open condition (kntk-targa-acquisition). Clariant's $4.7bn Ashland purchase is not expected to close until around end-2027 pending approvals (ash-clariant-cdr-acquisition). Deutsche Börse's Allfunds takeover has EU clearance but still needs English court sanction (db1-allfunds-acquisition). UniCredit needed EU clearance and a settlement with Berlin before its Commerzbank takeover could proceed (cbk-unicredit-takeover). Eldridge's purchase of Lukoil's international assets cannot close without OFAC approval (lkoh-eldridge-lukoil-international-divestiture). Samsung's newly signed $14.5bn Modexus purchase needs HSR and CFIUS clearance and is not expected to close until mid-2027 (mod-samsung-acquisition).",
-      "streak": 135
+      "note": "Regulators, courts, governments and supervisors, not the parties, keep setting deal timelines. The FTC, seven states and Canada's Competition Bureau are suing to block Cintas' $5.5bn UniFirst takeover, putting the deal on hold (unf-cintas-acquisition). Verizon's newly signed ~$6.5bn Fidium deal is not expected to close until early 2028 pending approvals (vz-fidium-acquisition). Targa's $13.3bn Kinetik deal carries an outside date that extends to May 2028 if antitrust is the only open condition (kntk-targa-acquisition). Clariant's $4.7bn Ashland purchase is not expected to close until around end-2027 pending approvals (ash-clariant-cdr-acquisition). Deutsche Börse's Allfunds takeover has EU clearance but still needs English court sanction (db1-allfunds-acquisition). UniCredit needed EU clearance and a settlement with Berlin before its Commerzbank takeover could proceed (cbk-unicredit-takeover). Eldridge's purchase of Lukoil's international assets cannot close without OFAC approval (lkoh-eldridge-lukoil-international-divestiture). Samsung's newly signed $14.5bn Modexus purchase needs HSR and CFIUS clearance and is not expected to close until mid-2027 (mod-samsung-acquisition). Two deals signed this weekend also face long approval paths: Expro's ~$3.5bn purchase of Baker Hughes' subsea unit is not expected to close until H2 2027 (xpro-baker-hughes-subsea-acquisition), and BP's sale of its North Sea business to Serica targets completion by end-2027 (bp-serica-north-sea-divestiture).",
+      "streak": 136
     },
     {
       "label": "European incumbents consolidating rivals for scale",
       "note": "Europe's banks, chemicals and defence groups are pursuing rivals for scale, while controlling shareholders, governments and supervisors decide the outcomes. UniCredit has reached broad agreement with Berlin and secured the final regulatory approval for its Commerzbank offer (cbk-unicredit-takeover). Intesa Sanpaolo has made a 'best and final' raise to its exchange offer for Monte dei Paschi, with the result resting on Delfin and Caltagirone before the 22 January close (bmps-intesa-takeover). Safran has signed an MoU to buy 70.1% of night-vision maker Theon at €47 a share, with a tender for the rest to follow (theon-safran-acquisition). Nexans has agreed its largest-ever deal, a $4.4bn purchase of cable maker Viakable funded partly by a ~€2.1bn rights issue (nex-viakable-acquisition).",
-      "streak": 68
+      "streak": 69
     },
     {
       "label": "North American energy companies buying scale in core assets",
-      "note": "Oil, gas, midstream and Permian land companies are paying up to deepen positions in basins they know. Targa has signed a ~$13.3bn deal for Permian gas gatherer Kinetik, lifting its Permian processing footprint by about a quarter (kntk-targa-acquisition). Texas Pacific Land agreed a ~$3.0bn all-stock purchase of EagleRock (tpl-eaglerock-acquisition). BKV agreed a $2bn purchase of SM Energy's Eagle Ford assets, roughly doubling its liquids production (bkv-sm-energy-eagle-ford-acquisition).",
-      "streak": 38
+      "note": "Oil, gas and midstream companies are paying up to deepen positions in basins they know. Targa has signed a ~$13.3bn deal for Permian gas gatherer Kinetik, lifting its Permian processing footprint by about a quarter (kntk-targa-acquisition). BKV agreed a $2bn purchase of SM Energy's Eagle Ford assets, roughly doubling its liquids production (bkv-sm-energy-eagle-ford-acquisition).",
+      "streak": 39
     },
     {
       "label": "Strategic buyers paying up for data-centre infrastructure",
       "note": "Owners of data-centre assets and suppliers to them are paying up for capacity and capability. Samsung's $14.5bn Modexus purchase buys thermal-management and cooling capacity for AI data centres (mod-samsung-acquisition). Goodman and Digital Realty have built a stake of about 19.9% in Australian operator NEXTDC at A$12.25 a share, and the board is telling them to bid for the whole company (nxt-goodman-digital-realty-stake).",
-      "streak": 4
+      "streak": 5
     }
   ]
 }

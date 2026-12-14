@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:45:00Z",
+  "generatedAt": "2026-12-14T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -165,30 +165,6 @@
       ]
     },
     {
-      "id": "crwd-zscaler-acquisition",
-      "ticker": "CRWD",
-      "counterparty": "Zscaler (ZS)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A signed ~$43.9bn all-stock deal (1.135 CRWD shares per ZS share, ~34% premium) bolts the largest network-security franchise onto CrowdStrike's endpoint platform, diluting CRWD holders to ~84% of the combined company in exchange for a >$10bn-ARR consolidator.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-20",
-          "headline": "CrowdStrike Is in Talks to Acquire Zscaler",
-          "source": "Bloomberg",
-          "priceReaction": "ZS +18%, CRWD -8% after hours"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-23",
-          "headline": "Zscaler Jumps 14.7% as CrowdStrike Moves to Acquire It on Nov. 23",
-          "source": "Yahoo Finance (GuruFocus)",
-          "priceReaction": "ZS +14.7% midday; CRWD down ~9%"
-        }
-      ]
-    },
-    {
       "id": "san-insmed-acquisition",
       "ticker": "SAN.PA",
       "counterparty": "Insmed (INSM)",
@@ -238,38 +214,6 @@
           "headline": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents",
           "source": "Clariant (GlobeNewswire)",
           "priceReaction": "Clariant +2.4%"
-        }
-      ]
-    },
-    {
-      "id": "tpl-eaglerock-acquisition",
-      "ticker": "TPL",
-      "counterparty": "EagleRock Land (EROK)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A ~$3.0bn all-stock purchase of a freshly IPO'd Permian surface-acreage peer takes TPL to ~1.0m fee surface acres and into New Mexico's Delaware Basin, with management pledging bigger buybacks and dividend growth from the combined cash flow.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-23",
-          "headline": "Texas Pacific Land Corporation and EagleRock Land announced that they have entered into a definitive agreement for TPL to acquire EagleRock in an all-stock transaction",
-          "source": "Texas Pacific Land (SEC 8-K press release)"
-        }
-      ]
-    },
-    {
-      "id": "var-conocophillips-norway-acquisition",
-      "ticker": "VAR.OL",
-      "counterparty": "ConocoPhillips (COP)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Vår Energi is buying ConocoPhillips' entire Norwegian upstream business, including operatorship of Greater Ekofisk and stakes in Troll and Oseberg, for a ~$4.4bn EV (~$2.5bn cash at closing plus assumed tax liabilities), lifting it toward ~550,000 boe/d with $0.7-1bn of targeted synergies, but possibly funded partly by an equity raise; closing targeted by end-Q1 2027 pending Norwegian approval.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-23",
-          "headline": "Vår Energi Strikes $4.4B Deal for ConocoPhillips' Norway Assets",
-          "source": "Offshore Engineer"
         }
       ]
     },
@@ -879,6 +823,38 @@
           "date": "2026-12-11",
           "headline": "Blackstone and CD&R Weigh Bids for Magnum Ice Cream, Reuters Reports",
           "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "id": "xpro-baker-hughes-subsea-acquisition",
+      "ticker": "XPRO",
+      "counterparty": "Baker Hughes (BKR)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A ~$3.5bn cash-and-stock purchase of Baker Hughes' subsea and surface pressure systems unit (subsea trees, production systems, flexible pipe) transforms Expro from a well-services specialist into a subsea equipment player, but hands Baker Hughes ~47% of the combined company and three of seven board seats, with closing not expected until H2 2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-13",
+          "headline": "Baker Hughes agrees $3.5 billion subsea business sale to Expro",
+          "source": "Upstream"
+        }
+      ]
+    },
+    {
+      "id": "bp-serica-north-sea-divestiture",
+      "ticker": "BP",
+      "counterparty": "Serica Energy (SQZ.L)",
+      "type": "divestiture",
+      "currentStatus": "confirmed",
+      "whyItMatters": "BP exits its six-decade UK North Sea production (ETAP, Clair, Clair Ridge, Glen Lyon) for $2.45bn upfront plus up to $1.15bn contingent and offloads the related decommissioning liabilities, advancing its debt-cutting disposal programme, while Serica takes on a step-change in scale and uncapped indemnities; completion targeted by end-2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-13",
+          "headline": "bp agrees sale of North Sea business to Serica Energy",
+          "source": "bp (press release)"
         }
       ]
     }
