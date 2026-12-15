@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:45:00Z",
+  "generatedAt": "2026-12-15T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -165,29 +165,6 @@
       ]
     },
     {
-      "id": "san-insmed-acquisition",
-      "ticker": "SAN.PA",
-      "counterparty": "Insmed (INSM)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Sanofi has agreed to pay $175 a share in cash (~$41bn, ~46% over the unaffected price) for Insmed and its fast-growing respiratory drug Brinsupri, buying a post-Dupixent growth leg at the cost of pharma's biggest deal in years and a much heavier balance sheet, with EPS accretion promised only by end-2028.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-19",
-          "headline": "Sanofi Considers Buying Insmed as Pharma Giants Seek New Drug Portfolios",
-          "source": "Bloomberg",
-          "priceReaction": "Insmed +18% intraday, volatility halt"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-24",
-          "headline": "Sanofi to buy Insmed for $41B in industry's largest acquisition in years",
-          "source": "Endpoints News"
-        }
-      ]
-    },
-    {
       "id": "ash-clariant-cdr-acquisition",
       "ticker": "ASH",
       "counterparty": "Clariant (CLN.SW) and CD&R",
@@ -214,22 +191,6 @@
           "headline": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents",
           "source": "Clariant (GlobeNewswire)",
           "priceReaction": "Clariant +2.4%"
-        }
-      ]
-    },
-    {
-      "id": "gpn-gtcr-take-private",
-      "ticker": "GPN",
-      "counterparty": "GTCR",
-      "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "GTCR, already Global Payments' largest holder at ~16%, is exploring a ~$50bn take-private and lining up Blackstone, Warburg Pincus and Apollo equity to reduce reliance on debt, which could put a sponsor floor under a slowing payments processor, though no offer or price has been made public.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-24",
-          "headline": "Exclusive-Blackstone, Warburg Pincus, Apollo in talks to back GTCR's $50 billion Global Payments deal, sources say",
-          "source": "Reuters"
         }
       ]
     },
@@ -855,6 +816,22 @@
           "date": "2026-12-13",
           "headline": "bp agrees sale of North Sea business to Serica Energy",
           "source": "bp (press release)"
+        }
+      ]
+    },
+    {
+      "id": "tkg-mtn-takeover-proposal",
+      "ticker": "TKG.JO",
+      "counterparty": "MTN Group (MTN.JO)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "MTN has begun due diligence on a possible offer of up to ~R44bn (~$2.5bn), about 39% above Telkom's pre-talks price, which would hand it the Openserve fibre network; the state's ~40% stake makes government backing the swing factor.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-14",
+          "headline": "MTN may offer up to R44bn for Telkom, insiders say",
+          "source": "News24 (Bloomberg)"
         }
       ]
     }
