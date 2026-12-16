@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:45:00Z",
+  "generatedAt": "2026-12-16T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -195,39 +195,6 @@
       ]
     },
     {
-      "id": "lkoh-eldridge-lukoil-international-divestiture",
-      "ticker": "LKOH.ME",
-      "counterparty": "Eldridge-led consortium (Todd Boehly, with US DFC)",
-      "type": "divestiture",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A signed ~$10bn share-swap sale of Lukoil International (stakes producing ~350,000 bpd abroad) to a US-government-backed group would finally resolve the sanctions-forced exit from Lukoil's foreign assets after Gunvor and Carlyle failed, but proceeds sit in UAE escrow, the price is well below the ~$22bn pre-sanctions book value, and the deal still needs OFAC approval with closing up to a year away.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-25",
-          "headline": "American Billionaire Signs U.S.-Backed Share Swap Deal to Buy Lukoil Global Assets",
-          "source": "The Moscow Times"
-        }
-      ]
-    },
-    {
-      "id": "dib-emirates-islamic-acquisition",
-      "ticker": "DIB.AE",
-      "counterparty": "Emirates Islamic (Emirates NBD, EMIRATESNBD.AE)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Dubai Islamic Bank is issuing about 3.5bn new shares (0.642 per Emirates Islamic share, ~$8.5bn on Bloomberg's maths) to buy Emirates NBD's Islamic arm, creating a ~AED585bn-asset lender, the world's second-largest listed Islamic bank, but leaving Emirates NBD as a ~32.5% anchor holder and requiring UAE central bank, CMA and shareholder approvals.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-25",
-          "headline": "Dubai Seals Deal to Form $159 Billion Islamic Banking Giant",
-          "source": "Bloomberg",
-          "priceReaction": "DIB shares up about 11%"
-        }
-      ]
-    },
-    {
       "id": "imb-altria-takeover-proposal",
       "ticker": "IMB.L",
       "counterparty": "Altria (MO)",
@@ -247,6 +214,12 @@
           "date": "2026-12-11",
           "headline": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
           "source": "Investing.com (Reuters)"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-15",
+          "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
+          "source": "Reuters"
         }
       ]
     },
@@ -832,6 +805,55 @@
           "date": "2026-12-14",
           "headline": "MTN may offer up to R44bn for Telkom, insiders say",
           "source": "News24 (Bloomberg)"
+        }
+      ]
+    },
+    {
+      "id": "rytm-astrazeneca-acquisition",
+      "ticker": "RYTM",
+      "counterparty": "AstraZeneca (AZN)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A $128-a-share cash price plus a CVR worth up to ~$11.2bn total turns Rhythm into AstraZeneca's rare-obesity franchise, putting a fixed exit on RYTM and showing big pharma will pay up for niche obesity assets outside the GLP-1 race.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-15",
+          "headline": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+          "source": "AstraZeneca"
+        }
+      ]
+    },
+    {
+      "id": "mgh-maas-founder-take-private",
+      "ticker": "MGH.AX",
+      "counterparty": "W & E Maas Holdings (founder-CEO Wes Maas)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "The founder-CEO, already the largest holder, is offering A$4.25 cash (~A$1.4bn, ~26% premium) to take Maas private, setting a floor under the shares but leaving minorities to judge whether an insider bid fully prices the business.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-14",
+          "headline": "Maas Group Founder Launches 1.4 Billion Dollar Takeover Bid",
+          "source": "Finance News Network",
+          "priceReaction": "~+20%"
+        }
+      ]
+    },
+    {
+      "id": "dan-paccar-drivetrain-jv",
+      "ticker": "DAN",
+      "counterparty": "PACCAR (PCAR)",
+      "type": "partnership",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Dana is moving its axle and driveline supply for Kenworth and Peterbilt trucks into a 51/49 JV with PACCAR funded by a PACCAR investment, locking in a key customer's volume while sharing ownership of that business.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-15",
+          "headline": "PACCAR and Dana Form Joint Venture for Axles and Drivelines",
+          "source": "Kalkine Media"
         }
       ]
     }
