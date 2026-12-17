@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:45:00Z",
+  "generatedAt": "2026-12-17T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -81,6 +81,12 @@
           "date": "2026-11-30",
           "headline": "JD.com announces decision to make a public delisting acquisition offer for CECONOMY AG",
           "source": "EQS"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-15",
+          "headline": "JD.com publishes offer document regarding public delisting acquisition offer for CECONOMY AG",
+          "source": "GlobeNewswire"
         }
       ]
     },
@@ -116,28 +122,6 @@
           "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
           "source": "CNBC",
           "priceReaction": "-12.3% in early trading"
-        }
-      ]
-    },
-    {
-      "id": "cbk-unicredit-takeover",
-      "ticker": "CBK.DE",
-      "counterparty": "UniCredit (UCG.MI)",
-      "type": "acquisition",
-      "currentStatus": "approved",
-      "whyItMatters": "With unconditional EU clearance and Berlin (13.3% holder) dropping its board-seat demands in return for a listed Frankfurt-headquartered entity, the last political obstacle to UniCredit's two-year pursuit of Commerzbank is largely gone, creating a cross-border eurozone banking champion.",
-      "phases": [
-        {
-          "status": "approved",
-          "date": "2026-11-18",
-          "headline": "Exclusive-UniCredit and Germany reach broad agreement on Commerzbank takeover",
-          "source": "Reuters"
-        },
-        {
-          "status": "approved",
-          "date": "2026-11-26",
-          "headline": "UniCredit receives KNF approvals regarding the Offer on Commerzbank, announces fulfilment of the Offer Conditions and calls for EGM",
-          "source": "UniCredit"
         }
       ]
     },
@@ -200,7 +184,7 @@
       "counterparty": "Altria (MO)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Altria has confirmed it is weighing a likely all-cash offer for Imperial Brands, and Nikkei now reports Japan Tobacco will join it in a joint proposal that would split Imperial's businesses between them and ease antitrust objections, putting a bid floor under the stock until the 24 December put-up-or-shut-up deadline, though Imperial says it has received no approach.",
+      "whyItMatters": "Imperial's board has now rejected three cash proposals from Altria and Japan Tobacco (£36.40, £37.40 and £38 a share, the last ~25% above the undisturbed price), with brokers suggesting ~£41 is needed, so the stock trades on whether the pair raise again or walk before the 24 December put-up-or-shut-up deadline.",
       "phases": [
         {
           "status": "confirmed",
@@ -220,6 +204,12 @@
           "date": "2026-12-15",
           "headline": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
           "source": "Reuters"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-17",
+          "headline": "Imperial Brands rejects £38 per-share cash takeover bid from Altria, Japan Tobacco",
+          "source": "Investing.com"
         }
       ]
     },
@@ -854,6 +844,54 @@
           "date": "2026-12-15",
           "headline": "PACCAR and Dana Form Joint Venture for Axles and Drivelines",
           "source": "Kalkine Media"
+        }
+      ]
+    },
+    {
+      "id": "exk-first-majestic-acquisition",
+      "ticker": "EXK",
+      "counterparty": "First Majestic Silver (AG)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "An all-share ~$2.6bn deal (0.752 First Majestic shares per Endeavour share) folds Endeavour's Terronera, Guanaceví and Kolpa mines into First Majestic, leaving Endeavour holders with ~31% of the biggest primary silver producer (~37m AgEq oz a year) and a stake that now moves with First Majestic's stock and the silver price.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-16",
+          "headline": "First Majestic Announces Acquisition of Endeavour Silver to Create the Leading Primary Silver Producer",
+          "source": "Newsfile"
+        }
+      ]
+    },
+    {
+      "id": "rsvr-wesbild-richmond-hill-take-private",
+      "ticker": "RSVR",
+      "counterparty": "Wesbild and Richmond Hill Investment Co.",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Insiders holding ~75% with Irenic are taking the music-rights company private at $11.75 cash (~$1.2bn EV, 12% above their March bid), so the minority's exit price is now fixed and the only open question is the majority-of-disinterested-holders vote before a 1H 2027 close.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-16",
+          "headline": "Reservoir Media to be acquired by Wesbild, Richmond Hill, in a $1.2B deal",
+          "source": "Seeking Alpha"
+        }
+      ]
+    },
+    {
+      "id": "syy-jetro-acquisition",
+      "ticker": "SYY",
+      "counterparty": "Jetro Restaurant Depot",
+      "type": "acquisition",
+      "currentStatus": "closed",
+      "whyItMatters": "Sysco has closed its ~$29bn purchase of the 172-store cash-and-carry chain, funded with ~$21bn of new debt and ~16% of its equity going to Jetro's owners, so leverage near 4.5x and the 24-month de-levering target now drive the investment case alongside the new independent-restaurant channel.",
+      "phases": [
+        {
+          "status": "closed",
+          "date": "2026-12-16",
+          "headline": "Sysco Completes Acquisition of Jetro Restaurant Depot",
+          "source": "GlobeNewswire"
         }
       ]
     }
