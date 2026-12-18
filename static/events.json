@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:45:00Z",
+  "generatedAt": "2026-12-18T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -238,22 +238,6 @@
       ]
     },
     {
-      "id": "db1-allfunds-acquisition",
-      "ticker": "DB1.DE",
-      "counterparty": "Allfunds (ALLFG.AS)",
-      "type": "acquisition",
-      "currentStatus": "approved",
-      "whyItMatters": "Unconditional EU merger clearance removes the main antitrust risk from Deutsche Börse's record ~€5.35bn purchase of fund-distribution platform Allfunds, its largest deal ever, pushing it deeper into fund data and distribution; English court sanction of the scheme and remaining clearances are left, with completion now expected in Q1 2027.",
-      "phases": [
-        {
-          "status": "approved",
-          "date": "2026-11-27",
-          "headline": "EU erlaubt Deutscher Börse Milliarden-Übernahme von Allfunds",
-          "source": "Handelsblatt"
-        }
-      ]
-    },
-    {
       "id": "sax-i-squared-take-private",
       "ticker": "SAX.DE",
       "counterparty": "I Squared Capital",
@@ -273,38 +257,6 @@
           "headline": "EQS-WpÜG: Übernahmeangebot; Zielgesellschaft: Ströer SE & Co. KGaA; Bieter: Lighthouse BidCo GmbH",
           "source": "EQS",
           "priceReaction": "up almost 7% to €43.90 on Xetra (as much as +8.3% intraday)"
-        }
-      ]
-    },
-    {
-      "id": "fcnca-united-fidelity-acquisition",
-      "ticker": "FCNCA",
-      "counterparty": "United Fidelity Bank (FDIC receivership)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "First Citizens is absorbing the biggest US bank failure since 2024 — ~$5.9bn of assets, 22 branches and about $4.5bn of deposits — at an asset discount of roughly $2.6bn and no deposit premium, repeating its SVB playbook of buying failed-bank franchises cheaply from the FDIC, with the payoff hinging on how the loan book performs.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-27",
-          "headline": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
-          "source": "PR Newswire"
-        }
-      ]
-    },
-    {
-      "id": "puig-artessence-acquisition",
-      "ticker": "PUIG.MC",
-      "counterparty": "Artessence (Advent International)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Puig is paying about €1.2bn in debt-funded cash for 75% of the owner of Parfums de Marly and Initio, deepening its bet on high-margin niche fragrance to hit its €8bn+ Vision 2032 revenue target; with options over the last 25% and an earn-out, leverage rises and the deal still needs a Puig shareholder vote before a Q2 2027 close.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-27",
-          "headline": "Puig to Pay €1.2 Billion for Control of Parfums de Marly Owner",
-          "source": "Bloomberg"
         }
       ]
     },
@@ -892,6 +844,22 @@
           "date": "2026-12-16",
           "headline": "Sysco Completes Acquisition of Jetro Restaurant Depot",
           "source": "GlobeNewswire"
+        }
+      ]
+    },
+    {
+      "id": "6723-aras-acquisition",
+      "ticker": "6723.T",
+      "counterparty": "Aras (GI Partners)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Renesas is spending $2.25bn of its own cash on a ~$175m-revenue PLM software firm, doubling down on the Altium-led bet that design and lifecycle software, not just chips, will drive its next leg of growth — at a steep sales multiple that raises the execution bar.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-17",
+          "headline": "Japan's Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
+          "source": "Reuters"
         }
       ]
     }
