@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:45:00Z",
+  "generatedAt": "2026-12-21T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -126,59 +126,6 @@
       ]
     },
     {
-      "id": "cgf-daiichi-life-takeover-proposal",
-      "ticker": "CGF.AX",
-      "counterparty": "TAL Daiichi Life Australia (Dai-ichi Life, 8750.T)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Dai-ichi Life's third, non-binding A$12.40-a-share proposal (~A$8.31bn) has won 30 business days of exclusive due diligence to mid-January 2027 plus a five-day matching right, so Challenger is now moving toward a control deal with its ~20% holder, even though the board still says the price falls short and analysts point to A$13+.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-18",
-          "headline": "Challenger Rejects New $4.4 Billion Daiichi Life Takeover Bid",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-30",
-          "headline": "Challenger gets sweetened $5.52 billion bid from Daiichi, grants exclusive access",
-          "source": "Investing.com (Reuters)",
-          "priceReaction": "Challenger up as much as 1.6% to A$11.89"
-        }
-      ]
-    },
-    {
-      "id": "ash-clariant-cdr-acquisition",
-      "ticker": "ASH",
-      "counterparty": "Clariant (CLN.SW) and CD&R",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Clariant has signed a binding all-cash deal at $74 a share (~$4.7bn EV including ~$2.8bn of Ashland debt), backed by top Ashland holder SABIC, that turns it into a consumer-ingredients group; it is funded partly by a ~$957m sale of its Adsorbents unit to Minerals Technologies and a ~CHF1.4-1.5bn CD&R investment for ~30% of Clariant, diluting existing holders, with closing only around end-2027 after shareholder and regulatory votes.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-22",
-          "headline": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland",
-          "source": "Bloomberg"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-23",
-          "headline": "Ashland edges higher after Clariant confirms takeover talks",
-          "source": "Seeking Alpha",
-          "priceReaction": "Ashland up about 1% in extended trading"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-30",
-          "headline": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents",
-          "source": "Clariant (GlobeNewswire)",
-          "priceReaction": "Clariant +2.4%"
-        }
-      ]
-    },
-    {
       "id": "imb-altria-takeover-proposal",
       "ticker": "IMB.L",
       "counterparty": "Altria (MO)",
@@ -210,30 +157,6 @@
           "date": "2026-12-17",
           "headline": "Imperial Brands rejects £38 per-share cash takeover bid from Altria, Japan Tobacco",
           "source": "Investing.com"
-        }
-      ]
-    },
-    {
-      "id": "kntk-targa-acquisition",
-      "ticker": "KNTK",
-      "counterparty": "Targa Resources (TRGP)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Targa buying the ~$9bn Permian gas gathering and processing operator would consolidate Delaware Basin midstream and give Blackstone (48%) and I Squared (19%) an exit after Kinetik's strategic review, with a deal possible as soon as next week but no price reported.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-25",
-          "headline": "Targa Is Said in Talks to Buy Kinetik in Major Pipeline Tie-Up",
-          "source": "Bloomberg",
-          "priceReaction": "Kinetik +11.5% after hours; Targa -4%"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-30",
-          "headline": "Targa Resources Corp. to Acquire Kinetik Holdings Inc. in an Immediately Accretive Transaction",
-          "source": "Targa Resources (press release)",
-          "priceReaction": "Kinetik shares fell"
         }
       ]
     },
@@ -283,22 +206,6 @@
       ]
     },
     {
-      "id": "acln-desmi-acquisition",
-      "ticker": "ACLN.SW",
-      "counterparty": "DESMI (One Equity Partners)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Accelleron is paying a ~$545m EV (~14x 2026 EBITDA) for Danish marine pump maker DESMI (~$300m revenue, >40% aftermarket), its biggest deal since listing, adding a second service-heavy marine franchise beside turbochargers but funded by a bridge loan that lifts net leverage to ~1.8x EBITDA, with closing by Q3 2027.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-30",
-          "headline": "Accelleron to acquire DESMI, expanding its marine product and service offering",
-          "source": "Accelleron"
-        }
-      ]
-    },
-    {
       "id": "theon-safran-acquisition",
       "ticker": "THEON.AS",
       "counterparty": "Safran (SAF.PA)",
@@ -334,23 +241,6 @@
           "date": "2026-12-02",
           "headline": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
           "source": "Nasdaq"
-        }
-      ]
-    },
-    {
-      "id": "lind-advance-take-private",
-      "ticker": "LIND",
-      "counterparty": "Advance (Condé Nast owner)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A $41-a-share all-cash take-private (~$3.2bn) caps Lindblad's upside near the offer price; holders now trade on deal-completion odds rather than expedition-cruise fundamentals.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-11-30",
-          "headline": "Lindblad Shares Soar As Condé Nast Owner Announces $3.2 Billion Takeover",
-          "source": "Benzinga",
-          "priceReaction": "+24.8% premarket"
         }
       ]
     },
@@ -911,6 +801,22 @@
           "headline": "MTU Aero Engines confirms bid interest in Melrose Industries",
           "source": "London South East",
           "priceReaction": "+1.1% to 691.8p (MTU -8.8%)"
+        }
+      ]
+    },
+    {
+      "id": "bgeo-citadele-acquisition",
+      "ticker": "BGEO.L",
+      "counterparty": "Citadele banka (Ripplewood-led consortium and EBRD)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Lion Finance's first move beyond Georgia and Armenia: ~€580m cash for up to 90% of a pan-Baltic bank at ~1.0x book, funded without new shares or acquisition debt, with a target of lifting Citadele's ROE to ~20% — a test of whether its high-return playbook travels to the eurozone.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-21",
+          "headline": "LFG signs the acquisition of Citadele Banka",
+          "source": "Lion Finance Group (LSE RNS)"
         }
       ]
     }
