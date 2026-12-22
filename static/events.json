@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:45:00Z",
+  "generatedAt": "2026-12-22T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -131,7 +131,7 @@
       "counterparty": "Altria (MO)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Imperial's board has now rejected three cash proposals from Altria and Japan Tobacco (£36.40, £37.40 and £38 a share, the last ~25% above the undisturbed price), with brokers suggesting ~£41 is needed, so the stock trades on whether the pair raise again or walk before the 24 December put-up-or-shut-up deadline.",
+      "whyItMatters": "Imperial's board has now rejected four cash proposals from Altria and Japan Tobacco, the latest £38.50 a share (~£29.1bn), while saying it will still engage on a higher price, so the stock trades on whether the pair raise again or walk before the 24 December put-up-or-shut-up deadline.",
       "phases": [
         {
           "status": "confirmed",
@@ -157,6 +157,12 @@
           "date": "2026-12-17",
           "headline": "Imperial Brands rejects £38 per-share cash takeover bid from Altria, Japan Tobacco",
           "source": "Investing.com"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-21",
+          "headline": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
+          "source": "RTTNews"
         }
       ]
     },
@@ -241,38 +247,6 @@
           "date": "2026-12-02",
           "headline": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
           "source": "Nasdaq"
-        }
-      ]
-    },
-    {
-      "id": "ng-paulson-donlin-acquisition",
-      "ticker": "NG",
-      "counterparty": "Paulson Advisers (40% of Donlin Gold)",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "NOVAGOLD now owns 100% of Donlin Gold via an all-share deal and re-domiciles as a ~$4.2bn US company, making it a pure single-asset bet on one of the largest undeveloped US gold projects, with Paulson as a major holder.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-12-01",
-          "headline": "NOVAGOLD Completes Acquisition of Donlin Gold, Consolidating 100% Ownership of an Asset Projected to be America's Largest Single Gold Mine",
-          "source": "EIN Presswire"
-        }
-      ]
-    },
-    {
-      "id": "kchol-guntner-acquisition",
-      "ticker": "KCHOL.IS",
-      "counterparty": "Güntner Group (A-HEAT Allied Heat Exchange Technology)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Koç's binding offer for a controlling stake in German cooling-systems maker Güntner, reportedly valued around €1.8bn, would be one of the conglomerate's largest foreign buys and gives it direct exposure to data-centre and industrial cooling demand.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-01",
-          "headline": "Koç Holding Güntner'i satın almak için bağlayıcı teklif verdi",
-          "source": "Bloomberg HT"
         }
       ]
     },
@@ -817,6 +791,40 @@
           "date": "2026-12-21",
           "headline": "LFG signs the acquisition of Citadele Banka",
           "source": "Lion Finance Group (LSE RNS)"
+        }
+      ]
+    },
+    {
+      "id": "vsure-cvc-take-private",
+      "ticker": "VSURE.ST",
+      "counterparty": "CVC Capital Partners",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Barely a year after its IPO at €13.25, Verisure trades below its listing price, and a CVC take-private backed by up to ~€11bn of bank debt would test whether 44% holder Hellman & Friedman accepts a buyout near today's depressed level or holds out for at least the IPO price.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-18",
+          "headline": "Verisure shares jump 3% on CVC takeover proposal",
+          "source": "Finwire",
+          "priceReaction": "+3%"
+        }
+      ]
+    },
+    {
+      "id": "cars-capital-one-acquisition",
+      "ticker": "CARS",
+      "counterparty": "Capital One (COF)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "A $17-a-share, ~$993m all-cash exit at a 32.5% premium caps Cars.com's upside at the deal price unless a rival bids, while Capital One gets a consumer car marketplace and dealer-software suite to feed its auto-lending arm. Closing is targeted for Q1 2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-21",
+          "headline": "Cars.com shares jump 31% as Capital One agrees to buy car-shopping site for $993M",
+          "source": "Investing.com",
+          "priceReaction": "+32.9% at close"
         }
       ]
     }
