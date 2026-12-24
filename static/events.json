@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:45:00Z",
+  "generatedAt": "2026-12-24T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -131,7 +131,7 @@
       "counterparty": "Altria (MO)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Imperial's board has now rejected four cash proposals from Altria and Japan Tobacco, the latest £38.50 a share (~£29.1bn), while saying it will still engage on a higher price, so the stock trades on whether the pair raise again or walk before the 24 December put-up-or-shut-up deadline.",
+      "whyItMatters": "After rejecting four proposals, Imperial's board says it is minded to recommend Altria and Japan Tobacco's 'best and final' £40-a-share (~£30.2bn) cash proposal, which lets holders keep specified dividends through FY28; the put-up-or-shut-up deadline moves to 15 January, and the stock now trades on regulatory deliverability and who carries the risk if clearance fails.",
       "phases": [
         {
           "status": "confirmed",
@@ -163,6 +163,18 @@
           "date": "2026-12-21",
           "headline": "Imperial Brands Rejects Around £29.1 Bln All-cash Revised Takeover Offer From Altria, Japan Tobacco",
           "source": "RTTNews"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-23",
+          "headline": "Altria Announces Best and Final Offer for Imperial Brands plc",
+          "source": "Altria (Business Wire)"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-24",
+          "headline": "Imperial Brands 'minded to recommend' fifth Altria, Japan Tobacco bid; shares jump",
+          "source": "Investing.com"
         }
       ]
     },
@@ -231,22 +243,6 @@
           "date": "2026-12-03",
           "headline": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",
           "source": "Safran"
-        }
-      ]
-    },
-    {
-      "id": "tech-merck-kgaa-acquisition",
-      "ticker": "TECH",
-      "counterparty": "Merck KGaA (MRK.DE)",
-      "type": "acquisition",
-      "currentStatus": "closed",
-      "whyItMatters": "Bio-Techne holders are cashed out at $73 a share, and Merck KGaA takes on its second-largest acquisition ever (~$11.3bn EV), a large bet on life-science tools that will shape its leverage and growth mix.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-12-02",
-          "headline": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
-          "source": "Nasdaq"
         }
       ]
     },
@@ -841,6 +837,22 @@
           "date": "2026-12-21",
           "headline": "DuPont to Acquire Nelipak From Kohlberg for $1.625 Billion",
           "source": "Citybiz"
+        }
+      ]
+    },
+    {
+      "id": "crto-applovin-acquisition",
+      "ticker": "CRTO",
+      "counterparty": "AppLovin (APP)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "AppLovin's binding $27.50-a-share cash offer (~$1.5bn equity, ~$1.2bn net of cash), a ~55% premium to the pre-leak price, puts a ceiling on Criteo's stock at the offer price; Criteo can only accept after a French works-council consultation and its US redomiciliation, with closing targeted for mid-2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-16",
+          "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
+          "source": "AppLovin (Business Wire)"
         }
       ]
     }
