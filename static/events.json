@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:45:00Z",
+  "generatedAt": "2026-12-25T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -224,61 +224,6 @@
       ]
     },
     {
-      "id": "theon-safran-acquisition",
-      "ticker": "THEON.AS",
-      "counterparty": "Safran (SAF.PA)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Safran would pay about €47 a share for the founder's ~70% of Theon and then owe a mandatory cash tender at the same price, putting a near-term exit price on Theon and giving Safran control of a night-vision supplier riding Europe's defence spending boom.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-02",
-          "headline": "Safran Confirms Advanced Talks to Acquire Controlling Stake in Theon International",
-          "source": "MarketScreener",
-          "priceReaction": "Theon shares up more than 40%"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-12-03",
-          "headline": "Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",
-          "source": "Safran"
-        }
-      ]
-    },
-    {
-      "id": "cpx-apollo-cpp-take-private",
-      "ticker": "CPX.TO",
-      "counterparty": "Apollo Funds and CPP Investments",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A fully equity-committed C$85-a-share cash take-private (~C$14bn equity, ~C$21bn with debt; 23% premium) caps Capital Power's upside near the offer, and the common dividend is suspended after January while the deal awaits a February 2027 vote and Investment Canada Act clearance, with closing in 2H 2027.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-03",
-          "headline": "Capital Power Announces Agreement to Be Acquired by Apollo Funds and CPP Investments in $14 Billion All-Cash Transaction",
-          "source": "Capital Power"
-        }
-      ]
-    },
-    {
-      "id": "hsy-built-brands-acquisition",
-      "ticker": "HSY",
-      "counterparty": "BUILT Brands",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Hershey is paying $2.8bn cash (plus up to $400m earnout, ~$500m tax benefit) for the No. 2 US protein-bar brand, funded with cash and short-term debt, betting on protein snacks to offset cocoa-cost pressure in its core chocolate business.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-03",
-          "headline": "Hershey to Acquire Built Brands for $2.8 Billion in Protein Bar Expansion",
-          "source": "Bloomberg"
-        }
-      ]
-    },
-    {
       "id": "nst-gold-fields-takeover-proposal",
       "ticker": "NST.AX",
       "counterparty": "Gold Fields (GFI)",
@@ -298,22 +243,6 @@
           "headline": "Gold Fields Withdraws Northern Star Offer After Rejection",
           "source": "Bloomberg",
           "priceReaction": "Northern Star -9.6%"
-        }
-      ]
-    },
-    {
-      "id": "unf-cintas-acquisition",
-      "ticker": "UNF",
-      "counterparty": "Cintas (CTAS)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "The FTC, seven states and DC have sued in Boston to block Cintas' $5.5bn takeover (with Canada's Competition Bureau also challenging), so the deal is on hold pending a court fight; if it fails Cintas owes UniFirst a $350m reverse termination fee.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-03",
-          "headline": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
-          "source": "CNBC"
         }
       ]
     },
@@ -853,6 +782,39 @@
           "date": "2026-12-16",
           "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
           "source": "AppLovin (Business Wire)"
+        }
+      ]
+    },
+    {
+      "id": "xifr-ares-take-private",
+      "ticker": "XIFR",
+      "counterparty": "Ares Management",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Ares' $11-a-unit cash take-private roughly doubles the pre-deal price and ends XPLR's life as a listed NextEra yieldco, with NextEra keeping ~30% of the operating partnership and Ares recapitalising it with ~$1.5bn equity and ~$1.9bn new debt.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-24",
+          "headline": "XPLR Infrastructure shares surge 97% on $11-a-share take-private deal",
+          "source": "Yahoo Finance",
+          "priceReaction": "+97% premarket"
+        }
+      ]
+    },
+    {
+      "id": "tt-baltimore-aircoil-acquisition",
+      "ticker": "TT",
+      "counterparty": "Baltimore Aircoil (Amsted Industries)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Trane's $6.75bn (16.3x 2027E EBITDA) debt-and-cash purchase of BAC buys heat-rejection and cooling-tower capacity aimed squarely at data-centre thermal demand, its largest bet yet on AI infrastructure cooling.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-21",
+          "headline": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets",
+          "source": "Business Wire"
         }
       ]
     }
