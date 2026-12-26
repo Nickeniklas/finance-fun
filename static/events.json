@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:45:00Z",
+  "generatedAt": "2026-12-26T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -456,22 +456,6 @@
           "headline": "Melrose receives £8.8bn takeover bid from private equity firms",
           "source": "City A.M.",
           "priceReaction": "+23%"
-        }
-      ]
-    },
-    {
-      "id": "atd-cumberland-farms-acquisition",
-      "ticker": "ATD.TO",
-      "counterparty": "Cumberland Farms (TDR Capital and the Issa brothers)",
-      "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "An ~$8bn purchase of the former EG Group's US chain would be Couche-Tard's biggest US deal in years after the Seven & i bid failed, adding scale in Circle K's core market and debt to its balance sheet.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-12-04",
-          "headline": "Exclusive: Couche-Tard in exclusive talks to buy Cumberland Farms",
-          "source": "Reuters"
         }
       ]
     },
