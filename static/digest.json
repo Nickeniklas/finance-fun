@@ -1,30 +1,28 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "whatChanged": [
-    "NEW: Ares Management agreed to take XPLR Infrastructure private for $11 a unit in cash (~$1bn equity value), roughly double the prior close, with NextEra keeping ~30% of the operating partnership; units jumped ~97%",
-    "NEW: Trane Technologies agreed to buy Baltimore Aircoil from Amsted Industries for $6.75bn to expand data-centre and industrial cooling; announced 21 December and missed by earlier runs",
-    "DROPPED: 4 stale deals"
+    "DROPPED: 1 stale deals"
   ],
   "themes": [
     {
       "label": "Public-to-private buyout offers on listed companies",
       "note": "Sponsors, strategics and insiders keep trying to take listed businesses off public markets, and financing and shareholders keep deciding the outcome. I Squared and InfraVia have launched a €44.75-a-share, ~€2.5bn cash offer for Ströer with its founders' ~44% behind it (sax-i-squared-take-private). EQT's raised ¥3,750 tender offer for Kakaku.com, backed by KDDI and the board, closed for acceptances on 23 December (kakaku-eqt-take-private). Ares has agreed an $11-a-unit cash take-private of NextEra's yieldco XPLR Infrastructure, roughly double the prior price (xifr-ares-take-private). Founder-CEO Wes Maas has proposed an A$4.25-a-share, ~A$1.4bn cash buyout of Maas Group (mgh-maas-founder-take-private). Insiders Wesbild and Richmond Hill signed a $11.75-a-share, ~$1.2bn take-private of Reservoir Media (rsvr-wesbild-richmond-hill-take-private). CGI has agreed an €80-a-share, ~€1bn all-cash tender offer for Aubay (aub-cgi-acquisition), and AppLovin has made a binding $27.50-a-share, ~$1.5bn cash offer for Criteo (crto-applovin-acquisition). Imperial Brands' board is minded to recommend Altria and Japan Tobacco's 'best and final' £40-a-share, ~£30.2bn proposal (imb-altria-takeover-proposal). JD.com, which already controls 59.8% of Ceconomy, has published a €4.60-a-share cash delisting offer for the rest (jd-ceconomy-acquisition). Authentic Brands is weighing Zuru as a partner for a possible Mattel takeover (mat-authentic-brands-acquisition). Bausch Health has gone public with a rejected $7-a-share bid for Vanda Pharmaceuticals (vnda-bausch-takeover-proposal). Advent International and Bain Capital have a ~£8.8bn, 705.4p-a-share proposal for Melrose that the board would recommend if made firm, with a 6 January deadline (mro-advent-bain-take-private), and Blackstone and CD&R are weighing bids for Magnum Ice Cream (micc-blackstone-cdr-take-private). CVC has made a non-binding take-private approach for Verisure, barely a year after its IPO (vsure-cvc-take-private). Not every buyer gets there: Aquarian's $4.1bn Brighthouse deal died without binding financing (bhf-aquarian-acquisition), and AVID declined to make a binding offer for Ingenia (ina-avid-takeover-proposal).",
-      "streak": 152
+      "streak": 153
     },
     {
       "label": "Signed M&A deals hitting regulatory or legal roadblocks",
       "note": "Regulators, courts, governments and supervisors, not the parties, keep setting deal timelines. Verizon's ~$6.5bn Fidium deal is not expected to close until early 2028 pending approvals (vz-fidium-acquisition). Samsung's $14.5bn Modexus purchase needs HSR and CFIUS clearance and targets mid-2027 (mod-samsung-acquisition). Expro's ~$3.5bn purchase of Baker Hughes' subsea unit is not expected to close until H2 2027 (xpro-baker-hughes-subsea-acquisition), BP's sale of its North Sea business to Serica targets completion by end-2027 (bp-serica-north-sea-divestiture), and Trane's $6.75bn Baltimore Aircoil purchase awaits regulatory approval for a late-Q2 2027 close (tt-baltimore-aircoil-acquisition).",
-      "streak": 147
+      "streak": 148
     },
     {
       "label": "European incumbents consolidating rivals for scale",
       "note": "Europe's banks, cable makers and defence groups are pursuing rivals for scale, while controlling shareholders, governments and supervisors decide the outcomes. Intesa Sanpaolo has made a 'best and final' raise to its exchange offer for Monte dei Paschi, with the result resting on Delfin and Caltagirone before the 22 January close (bmps-intesa-takeover). Nexans has agreed a $4.4bn purchase of cable maker Viakable funded partly by a ~€2.1bn rights issue (nex-viakable-acquisition). MTU Aero Engines is weighing a rival bid for GKN Aerospace owner Melrose, setting a strategic buyer against the Advent-Bain proposal (mro-mtu-takeover-proposal).",
-      "streak": 80
+      "streak": 81
     },
     {
       "label": "Strategic buyers paying up for data-centre infrastructure",
       "note": "Owners of data-centre assets and suppliers to them are paying up for capacity and capability. Samsung's $14.5bn Modexus purchase buys thermal-management and cooling capacity for AI data centres (mod-samsung-acquisition). Trane is paying $6.75bn, 16.3x forward EBITDA, for cooling-tower and heat-rejection maker Baltimore Aircoil, citing data-centre demand (tt-baltimore-aircoil-acquisition). Goodman and Digital Realty have built a ~19.9% stake in NEXTDC at A$12.25 a share, and the board is telling them to bid for the whole company (nxt-goodman-digital-realty-stake). Micron is paying $600m, including a $200m equity stake, to work with Wolfspeed on an advanced-packaging plant serving AI data centres (wolf-micron-partnership).",
-      "streak": 16
+      "streak": 17
     }
   ]
 }
