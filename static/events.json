@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:45:00Z",
+  "generatedAt": "2026-12-30T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -144,35 +144,12 @@
       ]
     },
     {
-      "id": "sax-i-squared-take-private",
-      "ticker": "SAX.DE",
-      "counterparty": "I Squared Capital",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "I Squared and InfraVia (via Lighthouse BidCo) have announced a €44.75-a-share all-cash offer (~€2.5bn equity, 39% over the undisturbed April price) backed by founders Udo Müller and Dirk Ströer's ~44%, so the shares now trade just under a cash ceiling, with a 65% acceptance threshold, an offer document due in January and closing targeted for Q2 2027.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-11-26",
-          "headline": "I Squared in Advanced Talks to Acquire German Advertiser Stroeer",
-          "source": "Reuters (via Global Banking & Finance Review)"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-12-09",
-          "headline": "EQS-WpÜG: Übernahmeangebot; Zielgesellschaft: Ströer SE & Co. KGaA; Bieter: Lighthouse BidCo GmbH",
-          "source": "EQS",
-          "priceReaction": "up almost 7% to €43.90 on Xetra (as much as +8.3% intraday)"
-        }
-      ]
-    },
-    {
       "id": "nex-viakable-acquisition",
       "ticker": "NEX.PA",
       "counterparty": "Viakable (Xignux)",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Nexans' largest-ever deal lifts sales by over 35% and shifts its mix toward US electrification, but at ~11x EBITDA funded by a ~€2.1bn rights issue plus ~€2bn of new bonds, so existing holders face dilution and higher leverage.",
+      "whyItMatters": "Nexans' largest-ever deal shifts its mix toward US electrification, and the revised funding eases the dilution that sank the shares: the rights issue drops from ~€2.1bn to ~€1.5bn, helped by a ~€650m hybrid and seller Xignux taking a ~5.5% stake, with a shareholder vote on 28 January.",
       "phases": [
         {
           "status": "confirmed",
@@ -180,6 +157,12 @@
           "headline": "Nexans shares slump 20% on $4.4 billion deal for cable maker Viakable",
           "source": "Reuters",
           "priceReaction": "-20% in early Paris trading"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-18",
+          "headline": "Nexans announces revised financing structure for the Viakable acquisition, Xignux to become a shareholder in Nexans",
+          "source": "Nexans (via Yahoo Finance)"
         }
       ]
     },
@@ -189,7 +172,7 @@
       "counterparty": "Goodman Group (GMG.AX) and Digital Realty (DLR), via Ackland Investments",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "Two strategic data-centre players now sit at the 19.9% takeover threshold after paying A$12.25 a share, putting a floor under any bid in the next four months and pushing NEXTDC toward a full control contest.",
+      "whyItMatters": "NEXTDC's board unanimously rejected a plan for two board seats and a swap of Digital Realty's Australian and New Zealand assets for new shares, telling the 19.9% holders to make a full offer at a control premium, so the upside now depends on whether they or another suitor actually bid.",
       "phases": [
         {
           "status": "confirmed",
@@ -197,6 +180,12 @@
           "headline": "NEXTDC shares surge as board says Goodman-led stake undervalues company",
           "source": "Reuters",
           "priceReaction": "+18.2% to A$12.26"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-29",
+          "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
+          "source": "Reuters (via The Star)"
         }
       ]
     },
@@ -256,7 +245,7 @@
       "counterparty": "EQT consortium",
       "type": "acquisition",
       "currentStatus": "confirmed",
-      "whyItMatters": "After a seven-month bidding war with SoftBank's LY and Bain, EQT's raised ¥3,750-a-share tender offer now has KDDI's unconditional support (KDDI and Digital Garage hold ~38%) and the Kakaku.com board's recommendation, making a take-private of the Tabelog operator at that price likely when the offer closes on 23 December.",
+      "whyItMatters": "EQT lifted its tender by a single yen to ¥3,751 and pushed the deadline to 18 January, leaving it about ¥100 below the LY-Bain group's conditional ¥3,850 proposal; with the shares trading above EQT's price, holders have little reason to tender unless the rival bid fails to launch.",
       "phases": [
         {
           "status": "confirmed",
@@ -269,23 +258,12 @@
           "date": "2026-12-11",
           "headline": "Kakaku.com's board backs the ¥3,750 bid",
           "source": "Tokyo Brief"
-        }
-      ]
-    },
-    {
-      "id": "mro-advent-bain-take-private",
-      "ticker": "MRO.L",
-      "counterparty": "Advent International and Bain Capital",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "A 705.4p-a-share, ~£8.8bn private-equity approach the board says it would recommend if firmed up puts a near-term floor under GKN Aerospace's owner, with a 6 January put-up-or-shut-up deadline and UK national-security review as the swing factors.",
-      "phases": [
+        },
         {
           "status": "confirmed",
-          "date": "2026-12-09",
-          "headline": "Melrose receives £8.8bn takeover bid from private equity firms",
-          "source": "City A.M.",
-          "priceReaction": "+23%"
+          "date": "2026-12-28",
+          "headline": "Kamgras 1 Raises Kakaku.com Tender Offer Price to 3,751 Yen, Extends Period to Jan. 18, 2027",
+          "source": "TipRanks"
         }
       ]
     },
@@ -678,6 +656,39 @@
           "date": "2026-12-25",
           "headline": "Kakaku.com Assesses Revised Bid Terms From LY-Bain Capital Consortium",
           "source": "MarketScreener"
+        }
+      ]
+    },
+    {
+      "id": "sgry-unitedhealth-takeover-proposal",
+      "ticker": "SGRY",
+      "counterparty": "UnitedHealth Group (UNH)",
+      "type": "acquisition",
+      "currentStatus": "confirmed",
+      "whyItMatters": "UnitedHealth's unsolicited $28-a-share cash proposal, plus a ticking fee of up to $2, tops the agreed $25 HealthSpan Partners deal by 12%; the special committee can now negotiate with it, so holders have a live bidding contest before the 25 January vote on HealthSpan's offer.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-28",
+          "headline": "Surgery Partners says UnitedHealth proposal 'likely' superior",
+          "source": "Seeking Alpha"
+        }
+      ]
+    },
+    {
+      "id": "stla-samsung-sdi-starplus-divestiture",
+      "ticker": "STLA",
+      "counterparty": "Samsung SDI (006400.KS)",
+      "type": "divestiture",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Stellantis raises $812m in cash by selling its 49% of the StarPlus battery venture in Indiana, stepping back from US cell-making, while Samsung SDI takes full control of a plant it is turning toward grid storage; closing is expected in 2027, subject to approvals.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-30",
+          "headline": "Samsung SDI to take full control of US battery venture with Stellantis",
+          "source": "Reuters",
+          "priceReaction": "Stellantis +1.6% in early Milan trading"
         }
       ]
     }
