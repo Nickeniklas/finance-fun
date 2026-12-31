@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:45:00Z",
+  "generatedAt": "2026-12-31T08:45:00Z",
   "events": [
     {
       "id": "ina-avid-takeover-proposal",
@@ -186,39 +186,6 @@
           "date": "2026-12-29",
           "headline": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
           "source": "Reuters (via The Star)"
-        }
-      ]
-    },
-    {
-      "id": "vnda-bausch-takeover-proposal",
-      "ticker": "VNDA",
-      "counterparty": "Bausch Health (BHC)",
-      "type": "acquisition",
-      "currentStatus": "confirmed",
-      "whyItMatters": "Bausch has gone public with an unsolicited $7-a-share all-cash bid (~64% premium) for Vanda's psychiatry portfolio (Fanapt, Hetlioz); the board rejected it and adopted a 10% poison pill, so the stock now trades between a rejected floor and whether Bausch raises or goes hostile.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-12-10",
-          "headline": "Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach",
-          "source": "Investing.com",
-          "priceReaction": "+40%"
-        }
-      ]
-    },
-    {
-      "id": "lion-mediawan-merger",
-      "ticker": "LION",
-      "counterparty": "Mediawan",
-      "type": "merger",
-      "currentStatus": "rumored",
-      "whyItMatters": "Reuters says Mediawan is in early talks to merge with the ~$4bn Hunger Games/John Wick studio in a deal that keeps the combined group listed and includes ~$2bn of cash from outside investors, reopening a sale process after Legendary's earlier approach fell short on price; no deal is assured.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-12-10",
-          "headline": "Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
-          "source": "Reuters (via MarketScreener)"
         }
       ]
     },
@@ -574,6 +541,12 @@
           "date": "2026-12-16",
           "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
           "source": "AppLovin (Business Wire)"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-29",
+          "headline": "Criteo receives shareholder approval for redomiciliation to U.S.",
+          "source": "TipRanks"
         }
       ]
     },
@@ -631,8 +604,8 @@
       "ticker": "YESBANK.NS",
       "counterparty": "Sumitomo Mitsui Financial Group (8316.T)",
       "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "SMFG moving from ~25% to 51% control of Yes Bank, with an open offer for 26% and reportedly up to ₹40,000 crore of fresh capital, would put a mid-sized Indian private bank under a Japanese megabank parent, pending RBI approval.",
+      "currentStatus": "confirmed",
+      "whyItMatters": "SMFG's banking arm would inject up to ₹53,180 crore (~$5.7bn) at ₹22.10 a share, lifting its stake from ~25% to at least 62%, and must offer the same price for up to 26% held by the public; existing holders gain a megabank parent but face heavy dilution, with an EGM on 23 January and approvals still to come.",
       "phases": [
         {
           "status": "rumored",
@@ -640,6 +613,13 @@
           "headline": "Japan's SMFG plans to buy India's Yes Bank, sources say",
           "source": "Reuters",
           "priceReaction": "+7% close"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-30",
+          "headline": "Yes Bank Board Approves ₹53,180 Crore SMBC Capital Infusion, Open Offer Price Fixed At ₹22.10",
+          "source": "Free Press Journal",
+          "priceReaction": "+1.6% close on 30 Dec; down about 7% on 31 Dec"
         }
       ]
     },
@@ -689,6 +669,56 @@
           "headline": "Samsung SDI to take full control of US battery venture with Stellantis",
           "source": "Reuters",
           "priceReaction": "Stellantis +1.6% in early Milan trading"
+        }
+      ]
+    },
+    {
+      "id": "naver-dunamu-acquisition",
+      "ticker": "035420.KS",
+      "counterparty": "Dunamu (Upbit)",
+      "type": "acquisition",
+      "currentStatus": "blocked",
+      "whyItMatters": "South Korea's antitrust regulator has stopped Naver's fintech arm from taking over Upbit's owner in a roughly $11bn share swap, removing its planned route into crypto trading and won stablecoins; the two sides say they will renegotiate the swap, and a court challenge remains possible.",
+      "phases": [
+        {
+          "status": "blocked",
+          "date": "2026-12-30",
+          "headline": "South Korea Blocks Naver's Takeover of Top Crypto Exchange",
+          "source": "Yahoo Finance",
+          "priceReaction": "-1.6% close"
+        }
+      ]
+    },
+    {
+      "id": "lbtya-ardian-wyre-divestiture",
+      "ticker": "LBTYA",
+      "counterparty": "Ardian",
+      "type": "divestiture",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Liberty Global and its Telenet unit raise €711m by selling 56.8% of Belgian network company Wyre, with the cash going to debt reduction ahead of the planned Ziggo Group spin-off; Liberty keeps about 10%, and closing is expected in mid-2027.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-29",
+          "headline": "Liberty Global to Sell Belgian Wyre Stake for €711 Million",
+          "source": "Bloomberg"
+        }
+      ]
+    },
+    {
+      "id": "rkt-buyback-suspension-nec-settlement",
+      "ticker": "RKT.L",
+      "counterparty": null,
+      "type": "capital-allocation",
+      "currentStatus": "confirmed",
+      "whyItMatters": "Reckitt is halting the remaining £350m of its £500m buyback as it pays up to $425m to settle more than 15,000 US baby-formula claims; that trades near-term capital returns for a much smaller legal overhang on Mead Johnson, though about 2,600 claims remain.",
+      "phases": [
+        {
+          "status": "confirmed",
+          "date": "2026-12-30",
+          "headline": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+          "source": "CNBC",
+          "priceReaction": "+2%"
         }
       ]
     }
