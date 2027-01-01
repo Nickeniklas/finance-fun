@@ -1,67 +1,6 @@
 {
-  "generatedAt": "2026-12-31T08:45:00Z",
+  "generatedAt": "2027-01-01T08:45:00Z",
   "events": [
-    {
-      "id": "ina-avid-takeover-proposal",
-      "ticker": "INA.AX",
-      "counterparty": "AVID Property Group",
-      "type": "acquisition",
-      "currentStatus": "abandoned",
-      "whyItMatters": "With AVID declining to lodge a binding offer by the 15 December deadline days after Warburg Pincus walked, no bidder remains for the whole of Ingenia, removing the takeover floor and leaving the stock to trade on its own A$1.27bn Peet acquisition and a separate A$1.09bn Discovery Parks offer for its holidays arm.",
-      "phases": [
-        {
-          "status": "confirmed",
-          "date": "2026-10-26",
-          "headline": "Ingenia Soars on Fresh $1.6 Billion Takeover Bid From AVID",
-          "source": "Bloomberg",
-          "priceReaction": "+8.3% intraday"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-02",
-          "headline": "AVID matches Warburg's Ingenia Communities bid and shuts out rival for now",
-          "source": "The Weekly Source"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-06",
-          "headline": "Ingenia Communities Receives Updated $5.55 Warburg Pincus Offer, Initiates AVID Matching Rights Process",
-          "source": "Kalkine Media"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-10",
-          "headline": "Ingenia Communities Sees Matched Offer from AVID Property Group",
-          "source": "ShareCafe"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-11-16",
-          "headline": "Ingenia Opens Process to AVID and Warburg at $5.55 Cash Proposal",
-          "source": "StockWireX"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-12-07",
-          "headline": "Warburg Pincus abandons $2.28b Ingenia bid, leaving AVID as last suitor standing",
-          "source": "Business News Australia",
-          "priceReaction": "-13.1% by 10:54am AEDT"
-        },
-        {
-          "status": "confirmed",
-          "date": "2026-12-08",
-          "headline": "Update on AVID non-exclusive proposal",
-          "source": "Ingenia Communities (ASX)"
-        },
-        {
-          "status": "abandoned",
-          "date": "2026-12-11",
-          "headline": "Ingenia Shares Plunge After Second Suitor Withdraws Takeover Bid",
-          "source": "Bloomberg",
-          "priceReaction": "as much as -27% intraday; about -23% to A$3.37"
-        }
-      ]
-    },
     {
       "id": "jd-ceconomy-acquisition",
       "ticker": "JD",
@@ -190,23 +129,6 @@
       ]
     },
     {
-      "id": "min-posco-lithium-partnership",
-      "ticker": "MIN.AX",
-      "counterparty": "POSCO Holdings (005490.KS)",
-      "type": "partnership",
-      "currentStatus": "closed",
-      "whyItMatters": "POSCO has paid US$765m cash for 30% of LithCo, the vehicle holding MinRes' 50% stakes in the Wodgina and Mt Marion lithium mines, giving the heavily indebted MinRes cash to retire high-coupon notes and cut interest costs, at the price of ceding 30% of its lithium upside while it stays operator.",
-      "phases": [
-        {
-          "status": "closed",
-          "date": "2026-12-11",
-          "headline": "MinRes and POSCO Holdings complete lithium partnership",
-          "source": "Mineral Resources (ASX)",
-          "priceReaction": "down almost 5% to about A$39.21 in a weaker market"
-        }
-      ]
-    },
-    {
       "id": "kakaku-eqt-take-private",
       "ticker": "2371.T",
       "counterparty": "EQT consortium",
@@ -231,22 +153,6 @@
           "date": "2026-12-28",
           "headline": "Kamgras 1 Raises Kakaku.com Tender Offer Price to 3,751 Yen, Extends Period to Jan. 18, 2027",
           "source": "TipRanks"
-        }
-      ]
-    },
-    {
-      "id": "micc-blackstone-cdr-take-private",
-      "ticker": "MICC.AS",
-      "counterparty": "Blackstone and CD&R",
-      "type": "acquisition",
-      "currentStatus": "rumored",
-      "whyItMatters": "Two large buyout firms hiring advisers on possible bids for the Unilever spin-off signals real private-equity appetite for Magnum, though the record share price and tax constraints make an actual bid harder to land.",
-      "phases": [
-        {
-          "status": "rumored",
-          "date": "2026-12-11",
-          "headline": "Blackstone and CD&R Weigh Bids for Magnum Ice Cream, Reuters Reports",
-          "source": "Reuters"
         }
       ]
     },
@@ -328,6 +234,12 @@
           "headline": "Maas Group Founder Launches 1.4 Billion Dollar Takeover Bid",
           "source": "Finance News Network",
           "priceReaction": "~+20%"
+        },
+        {
+          "status": "confirmed",
+          "date": "2026-12-16",
+          "headline": "Maas Group pushes back on $1.4b privatisation bid by founder",
+          "source": "Business News Australia"
         }
       ]
     },
@@ -719,6 +631,22 @@
           "headline": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
           "source": "CNBC",
           "priceReaction": "+2%"
+        }
+      ]
+    },
+    {
+      "id": "edn-ypf-metrogas-acquisition",
+      "ticker": "EDN",
+      "counterparty": "YPF (Metrogas stake)",
+      "type": "acquisition",
+      "currentStatus": "approved",
+      "whyItMatters": "Clearance lets Edenor add control of Argentina's largest gas distributor to its power grid for US$780m and lets YPF exit a non-core utility, but the regulator barred passing the price or financing costs into tariffs, so Edenor's shareholders carry the cost of the deal.",
+      "phases": [
+        {
+          "status": "approved",
+          "date": "2026-12-31",
+          "headline": "El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$780 millones",
+          "source": "La Nación"
         }
       ]
     }

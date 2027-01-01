@@ -1,33 +1,30 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "whatChanged": [
-    "NEW: South Korea's antitrust regulator blocks Naver Financial's roughly $11bn takeover of Upbit owner Dunamu",
-    "NEW: Liberty Global to sell 56.8% of Belgian network company Wyre to Ardian for €711m",
-    "NEW: Reckitt suspends the remaining £350m of its buyback as it settles US baby-formula claims for up to $425m",
-    "ADVANCED: Yes Bank's board approves SMFG's ~$5.7bn investment for at least 62%, with an open offer at ₹22.10 (rumored → confirmed)",
-    "ADVANCED: Criteo shareholders approve the US redomiciliation that AppLovin's $27.50-a-share offer depends on (confirmed → confirmed)",
-    "DROPPED: 2 stale deals"
+    "NEW: Argentina's regulator clears Edenor's US$780m purchase of YPF's 70% stake in gas distributor Metrogas",
+    "ADVANCED: Maas Group's independent committee says founder Wes Maas's A$4.25-a-share bid undervalues the company, in a 16 December response not previously recorded (confirmed → confirmed)",
+    "DROPPED: 3 stale deals"
   ],
   "themes": [
     {
       "label": "Public-to-private buyout offers on listed companies",
-      "note": "Sponsors, strategics and insiders keep trying to take listed businesses off public markets, and financing and shareholders keep deciding the outcome. UnitedHealth's $28-a-share proposal for Surgery Partners tops an agreed $25 HealthSpan Partners deal, and the special committee has opened talks (sgry-unitedhealth-takeover-proposal). EQT has raised its Kakaku.com tender offer by one yen to ¥3,751 and extended it to 18 January (kakaku-eqt-take-private), and the LY Corp-Bain group has come back with a conditional ¥3,850 counter-proposal (kakaku-ly-bain-take-private). Ares has agreed an $11-a-unit cash take-private of NextEra's yieldco XPLR Infrastructure, roughly double the prior price (xifr-ares-take-private). Founder-CEO Wes Maas has proposed an A$4.25-a-share, ~A$1.4bn cash buyout of Maas Group (mgh-maas-founder-take-private). Insiders Wesbild and Richmond Hill signed a $11.75-a-share, ~$1.2bn take-private of Reservoir Media (rsvr-wesbild-richmond-hill-take-private). CGI has agreed an €80-a-share, ~€1bn all-cash tender offer for Aubay (aub-cgi-acquisition), and AppLovin has made a binding $27.50-a-share, ~$1.5bn cash offer for Criteo, whose shareholders have now approved the US move it depends on (crto-applovin-acquisition). Imperial Brands' board is minded to recommend Altria and Japan Tobacco's 'best and final' £40-a-share, ~£30.2bn proposal (imb-altria-takeover-proposal). JD.com, which already controls 59.8% of Ceconomy, has published a €4.60-a-share cash delisting offer for the rest (jd-ceconomy-acquisition). Blackstone and CD&R are weighing bids for Magnum Ice Cream (micc-blackstone-cdr-take-private). CVC has made a non-binding take-private approach for Verisure, barely a year after its IPO (vsure-cvc-take-private). Not every buyer gets there: AVID declined to make a binding offer for Ingenia (ina-avid-takeover-proposal).",
-      "streak": 158
+      "note": "Sponsors, strategics and insiders keep trying to take listed businesses off public markets, and financing and shareholders keep deciding the outcome. UnitedHealth's $28-a-share proposal for Surgery Partners tops an agreed $25 HealthSpan Partners deal, and the special committee has opened talks (sgry-unitedhealth-takeover-proposal). EQT has raised its Kakaku.com tender offer by one yen to ¥3,751 and extended it to 18 January (kakaku-eqt-take-private), and the LY Corp-Bain group has come back with a conditional ¥3,850 counter-proposal (kakaku-ly-bain-take-private). Ares has agreed an $11-a-unit cash take-private of NextEra's yieldco XPLR Infrastructure, roughly double the prior price (xifr-ares-take-private). Founder-CEO Wes Maas has proposed an A$4.25-a-share, ~A$1.4bn cash buyout of Maas Group, which its independent committee says undervalues the company (mgh-maas-founder-take-private). Insiders Wesbild and Richmond Hill signed a $11.75-a-share, ~$1.2bn take-private of Reservoir Media (rsvr-wesbild-richmond-hill-take-private). CGI has agreed an €80-a-share, ~€1bn all-cash tender offer for Aubay (aub-cgi-acquisition), and AppLovin has made a binding $27.50-a-share, ~$1.5bn cash offer for Criteo, whose shareholders have now approved the US move it depends on (crto-applovin-acquisition). Imperial Brands' board is minded to recommend Altria and Japan Tobacco's 'best and final' £40-a-share, ~£30.2bn proposal (imb-altria-takeover-proposal). JD.com, which already controls 59.8% of Ceconomy, has published a €4.60-a-share cash delisting offer for the rest (jd-ceconomy-acquisition). CVC has made a non-binding take-private approach for Verisure, barely a year after its IPO (vsure-cvc-take-private).",
+      "streak": 159
     },
     {
       "label": "Signed M&A deals hitting regulatory or legal roadblocks",
-      "note": "Regulators, courts, governments and supervisors, not the parties, keep setting deal timelines and sometimes outcomes. South Korea's Fair Trade Commission has blocked Naver Financial's roughly $11bn takeover of Upbit owner Dunamu after a review of about 13 months (naver-dunamu-acquisition). Expro's ~$3.5bn purchase of Baker Hughes' subsea unit is not expected to close until H2 2027 (xpro-baker-hughes-subsea-acquisition), BP's sale of its North Sea business to Serica targets completion by end-2027 (bp-serica-north-sea-divestiture), and Trane's $6.75bn Baltimore Aircoil purchase awaits regulatory approval for a late-Q2 2027 close (tt-baltimore-aircoil-acquisition).",
-      "streak": 153
+      "note": "Regulators, courts, governments and supervisors, not the parties, keep setting deal timelines and sometimes outcomes. South Korea's Fair Trade Commission has blocked Naver Financial's roughly $11bn takeover of Upbit owner Dunamu after a review of about 13 months (naver-dunamu-acquisition). Argentina's regulator has cleared Edenor's US$780m Metrogas purchase, but only on condition that the price and financing costs stay out of customer tariffs (edn-ypf-metrogas-acquisition). Expro's ~$3.5bn purchase of Baker Hughes' subsea unit is not expected to close until H2 2027 (xpro-baker-hughes-subsea-acquisition), BP's sale of its North Sea business to Serica targets completion by end-2027 (bp-serica-north-sea-divestiture), and Trane's $6.75bn Baltimore Aircoil purchase awaits regulatory approval for a late-Q2 2027 close (tt-baltimore-aircoil-acquisition).",
+      "streak": 154
     },
     {
       "label": "European incumbents consolidating rivals for scale",
       "note": "Europe's cable makers and defence groups are pursuing rivals for scale, while shareholders and governments decide the outcomes. Nexans has agreed a $4.4bn purchase of cable maker Viakable with the rights issue now cut to ~€1.5bn (nex-viakable-acquisition). MTU Aero Engines is weighing a rival bid for GKN Aerospace owner Melrose, setting a strategic buyer against the Advent-Bain proposal (mro-mtu-takeover-proposal).",
-      "streak": 86
+      "streak": 87
     },
     {
       "label": "Strategic buyers paying up for data-centre infrastructure",
       "note": "Owners of data-centre assets and suppliers to them are paying up for capacity and capability. Trane is paying $6.75bn, 16.3x forward EBITDA, for cooling-tower and heat-rejection maker Baltimore Aircoil, citing data-centre demand (tt-baltimore-aircoil-acquisition). Goodman and Digital Realty have built a ~19.9% stake in NEXTDC at A$12.25 a share, and the board has rejected their plan for board seats and an asset swap, telling them to bid for the whole company (nxt-goodman-digital-realty-stake). Micron is paying $600m, including a $200m equity stake, to work with Wolfspeed on an advanced-packaging plant serving AI data centres (wolf-micron-partnership).",
-      "streak": 22
+      "streak": 23
     }
   ]
 }
