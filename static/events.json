@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:45:00Z",
+  "generatedAt": "2027-01-02T08:45:00Z",
   "events": [
     {
       "id": "jd-ceconomy-acquisition",
@@ -647,6 +647,38 @@
           "date": "2026-12-31",
           "headline": "El Gobierno autorizó formalmente la compra del 70% de Metrogas por parte de Edenor por US$780 millones",
           "source": "La Nación"
+        }
+      ]
+    },
+    {
+      "id": "cty1s-noga-finnish-malls-divestiture",
+      "ticker": "CTY1S.HE",
+      "counterparty": "Noga Finland Retail Properties (controlled by G City's shareholders)",
+      "type": "divestiture",
+      "currentStatus": "abandoned",
+      "whyItMatters": "Citycon loses a ~€423m sale of three Finnish malls (Myyrmanni, Koskikeskus, Trio) whose proceeds were earmarked for buying back bonds and hybrid debt, leaving a large hole in its ~€1bn disposal target and keeping leverage, with loan-to-value above 50%, the central issue.",
+      "phases": [
+        {
+          "status": "abandoned",
+          "date": "2026-12-30",
+          "headline": "Inside information: Citycon's divestment of three shopping centers in Finland will not be completed",
+          "source": "Citycon (via Inderes)"
+        }
+      ]
+    },
+    {
+      "id": "009150-nvidia-substrate-partnership",
+      "ticker": "009150.KS",
+      "counterparty": "Nvidia (NVDA)",
+      "type": "partnership",
+      "currentStatus": "rumored",
+      "whyItMatters": "If confirmed, about ₩9tn (~$6bn-7bn) of Nvidia money for new substrate plants in Sejong and Busan would have a key customer fund much of Samsung Electro-Mechanics' AI expansion, but neither company has confirmed the sum, it is unclear whether it is equity or prepayment, and output is not targeted until 2029.",
+      "phases": [
+        {
+          "status": "rumored",
+          "date": "2026-12-31",
+          "headline": "Nvidia reportedly plans $6.8 billion investment in Samsung Electro-Mechanics substrate plants",
+          "source": "The Tech Capital (citing Korea Economic Daily)"
         }
       ]
     }
